@@ -1,0 +1,4 @@
+# GitHub Pages runs Jekyll, which skips dot-folders. Serve the one iOS
+# reads to trust seriel.app for the app's Trakt sign-in callback.
+include:
+  - .well-known
