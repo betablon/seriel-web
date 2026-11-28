@@ -89,7 +89,7 @@
       <p class="eyebrow">Datenschutz</p>
       <h1 class="display">Datenschutz&shy;erklärung</h1>
       <p class="lead">Seriel hat keine eigenen Server, kein Nutzerkonto, keine Werbung und keine Analyse-Tools. Hier steht genau, welche Daten trotzdem fließen, wohin und warum.</p>
-      <p class="stamp">Stand: 16. November 2026 · <a class="text-link" href="#en" data-lang-set="en">English version</a></p>
+      <p class="stamp">Stand: 28. November 2026 · <a class="text-link" href="#en" data-lang-set="en">English version</a></p>
     </div>
   </section>
 
@@ -117,7 +117,7 @@
           <ul>
             <li><strong>Kein Konto, keine eigenen Server.</strong> Deine Bibliothek (Serien, Fortschritt, Bewertungen, Rezensionen, Einstellungen) wird auf deinem Gerät gespeichert, nicht bei uns. Wir haben keinen Zugriff darauf.</li>
             <li><strong>Keine Werbung, kein Tracking, keine Analyse-SDKs.</strong> Wir verkaufen keine Daten und erstellen keine Profile.</li>
-            <li><strong>Serieninformationen kommen direkt von Trakt und TMDB, Links zu Streamingdiensten von Wikidata.</strong> Dafür verbindet sich die App mit deren Servern; diese erfahren dabei deine IP-Adresse und welche Inhalte abgerufen werden.</li>
+            <li><strong>Serieninformationen kommen direkt von Trakt und TMDB, Links zu Streamingdiensten von Wikidata, Folgenbeschreibungen für Rückblicke von TVmaze.</strong> Dafür verbindet sich die App mit deren Servern; diese erfahren dabei deine IP-Adresse und welche Inhalte abgerufen werden.</li>
             <li><strong>Nur auf deine Veranlassung</strong> importiert Seriel ein öffentliches Trakt-Profil oder synchronisiert (mit Seriel&nbsp;Pro) mit deinem Trakt-Konto.</li>
             <li><strong>iCloud nur für das erneute Ansehen.</strong> Mit Seriel&nbsp;Pro gleicht die App über deine eigene iCloud ab, welche Serien du gerade erneut siehst. Diese Daten liegen in deinem Apple Account; wir sehen sie nicht.</li>
             <li><strong>Käufe wickelt Apple ab.</strong> Wir erhalten keine Zahlungsdaten.</li>
@@ -216,10 +216,17 @@
         <p>Mitteilungen über neue Folgen, Staffeln, Verlängerungen und Serienenden erzeugt die App lokal auf deinem Gerät und plant sie über iOS ein. Wir betreiben keinen Push-Server und erhalten kein Gerätekennzeichen; nur für den Abgleich über iCloud nutzt Apple eines (Abschnitt&nbsp;2.7). Für das Bild in einer Mitteilung lädt die App das Poster von TMDB (Abschnitt&nbsp;2.3). Mitteilungen erscheinen nur, wenn du sie in iOS erlaubst; du kannst sie in der App je Art oder in den iOS-Einstellungen jederzeit abschalten. <strong>Rechtsgrundlage</strong> ist Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;b DSGVO.</p>
 
         <h3 id="de-hintergrund">2.9 Aktualisierung im Hintergrund</h3>
-        <p>Wenn iOS es erlaubt (&bdquo;Hintergrundaktualisierung&ldquo;), aktualisiert die App gelegentlich auch geschlossen deine Serieninformationen und, falls du angemeldet bist, die Synchronisierung mit Trakt. Meldet iCloud eine Änderung von einem anderen Gerät, holt die App sie ebenfalls im Hintergrund ab. Dabei werden die in den Abschnitten&nbsp;2.2, 2.3, 2.6 und 2.7 genannten Daten verarbeitet. Du kannst das unter Einstellungen &rsaquo; Allgemein &rsaquo; Hintergrundaktualisierung abschalten.</p>
+        <p>Wenn iOS es erlaubt (&bdquo;Hintergrundaktualisierung&ldquo;), aktualisiert die App gelegentlich auch geschlossen deine Serieninformationen und, falls du angemeldet bist, die Synchronisierung mit Trakt. Meldet iCloud eine Änderung von einem anderen Gerät, holt die App sie ebenfalls im Hintergrund ab. Mit Seriel&nbsp;Pro schreibt die App nachts außerdem Rückblicke für Serien vor, die du länger nicht gesehen hast (Abschnitt&nbsp;2.10). Dabei werden die in den Abschnitten&nbsp;2.2, 2.3, 2.6, 2.7 und 2.10 genannten Daten verarbeitet. Du kannst das unter Einstellungen &rsaquo; Allgemein &rsaquo; Hintergrundaktualisierung abschalten.</p>
 
-        <h3 id="de-ki">2.10 Zusammenfassung von Rezensionen mit Apple Intelligence</h3>
-        <p>Auf Geräten mit Apple Intelligence fasst die App öffentliche, nicht als Spoiler markierte Rezensionen zu einer Serie mit Apples Sprachmodell auf dem Gerät (Foundation Models) zusammen. Die Verarbeitung findet vollständig auf deinem Gerät statt; die App sendet dafür keine Texte an uns oder an Apple. Es handelt sich nicht um eine automatisierte Entscheidung im Sinne des Art.&nbsp;22 DSGVO.</p>
+        <h3 id="de-ki">2.10 Rückblicke und Zusammenfassungen mit Apple Intelligence</h3>
+        <p><strong>Rückblicke (Seriel&nbsp;Pro):</strong> Kehrst du nach einigen Wochen zu einer Serie zurück, schreibt die App auf Geräten mit Apple Intelligence einen Rückblick auf die Folgen, die du bis dahin gesehen hast. Grundlage sind die Folgenbeschreibungen von TVmaze, einer frei zugänglichen Seriendatenbank. Dafür lädt die App die Folgenliste der Serie von TVmaze, wenn du die Seite einer solchen Serie öffnest, und nachts im Hintergrund für Serien, die du seit einigen Wochen nicht gesehen hast (Abschnitt&nbsp;2.9). Dabei werden übermittelt:</p>
+        <ul>
+          <li>deine IP-Adresse und technische Verbindungsdaten (z.&nbsp;B. der Zeitpunkt sowie App- und Systemversion im Kopf der Anfrage);</li>
+          <li>die Kennung der Serie bei TheTVDB oder IMDb, die die App zuvor von TMDB erhalten hat.</li>
+        </ul>
+        <p>Welche Folgen du gesehen hast, enthält die Anfrage nicht, ebenso wenig weitere Angaben über dich, deine Bibliothek oder dein Gerät, und ein Konto bei TVmaze brauchst du nicht. Die App merkt sich die Folgenliste auf deinem Gerät und fragt dieselbe Serie in der Regel frühestens nach einer Woche erneut ab. TVmaze (<a href="https://www.tvmaze.com" rel="noopener">tvmaze.com</a>) nennt weder Betreiber noch Sitz und verarbeitet die Daten als eigenständiger Verantwortlicher nach seiner <a href="https://www.tvmaze.com/site/privacy" rel="noopener">Datenschutzerklärung</a>. <strong>Rechtsgrundlage</strong> ist Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;b DSGVO.</p>
+        <p><strong>Zusammenfassungen von Rezensionen:</strong> Auf Geräten mit Apple Intelligence fasst die App außerdem öffentliche Rezensionen zu einer Serie zusammen und lässt dabei alles weg, was als Spoiler markiert ist.</p>
+        <p>Beides schreibt Apples Sprachmodell auf dem Gerät (Foundation Models). Die Verarbeitung findet vollständig auf deinem Gerät statt; die App sendet dafür keine Texte an uns oder an Apple. Es handelt sich nicht um eine automatisierte Entscheidung im Sinne des Art.&nbsp;22 DSGVO.</p>
 
         <h3 id="de-kaeufe">2.11 Käufe (Seriel Pro)</h3>
         <p>Seriel&nbsp;Pro kaufst du über den App Store. Kauf, Zahlung, Rechnung, Familienfreigabe, &bdquo;Kaufanfrage&ldquo; und Rückerstattung wickelt Apple ab, in der EU Apple Distribution International Ltd., Hollyhill Industrial Estate, Hollyhill, Cork, Irland, als eigenständiger Verantwortlicher nach der <a href="https://www.apple.com/de/legal/privacy/" rel="noopener">Datenschutzrichtlinie von Apple</a>. Wir erhalten keine Zahlungsdaten und weder deinen Namen noch deine E-Mail-Adresse. Apple stellt uns Verkaufsberichte bereit, die keinen Rückschluss auf dich als Person zulassen.</p>
@@ -263,6 +270,7 @@
               <tr><td>trakt, inc. (USA)</td><td>Serieninformationen, Profil-Import, Synchronisierung (Pro)</td><td>eigener Verantwortlicher</td></tr>
               <tr><td>TMDB / TiVo Platform Technologies LLC (USA)</td><td>Bilder, ergänzende Daten, Streaming-Verfügbarkeit</td><td>eigener Verantwortlicher</td></tr>
               <tr><td>Wikimedia Foundation, Inc. (USA)</td><td>Links zu Streamingdiensten über Wikidata (Pro)</td><td>eigener Verantwortlicher</td></tr>
+              <tr><td>TVmaze (Betreiber und Sitz nicht angegeben)</td><td>Folgenbeschreibungen für Rückblicke (Pro)</td><td>eigener Verantwortlicher</td></tr>
               <tr><td>Apple Distribution International Ltd. (Irland) und Apple Inc. (USA)</td><td>App Store, Käufe, Abgleich über iCloud (Pro), Diagnosedaten, TestFlight, Backups</td><td>eigener Verantwortlicher</td></tr>
               <tr><td>Apple (iCloud Mail)</td><td>unser E-Mail-Postfach</td><td>Dienstleister</td></tr>
               <tr><td>GitHub, Inc. (USA)</td><td>Hosting der Website</td><td>Dienstleister; Sicherheitsprotokolle in eigener Verantwortung</td></tr>
@@ -275,7 +283,7 @@
 
       <section id="de-drittland" data-toc-section>
         <h2>6. Übermittlung in Drittländer</h2>
-        <p>Die genannten Anbieter haben ihren Sitz in den USA oder verarbeiten Daten auch dort. Für die USA hat die Europäische Kommission am 10.&nbsp;Juli 2023 einen Angemessenheitsbeschluss erlassen (EU-US Data Privacy Framework), der für zertifizierte Unternehmen gilt. Nach eigenen Angaben sind Apple Inc., GitHub, Inc. und Cloudflare, Inc. zertifiziert. Trakt gibt an, Übermittlungen auf die Standardvertragsklauseln der Europäischen Kommission zu stützen. Soweit kein solcher Mechanismus greift, erfolgt die Übermittlung an Trakt, TMDB und die Wikimedia Foundation, weil sie für die von dir genutzten Funktionen erforderlich ist (Art.&nbsp;49 Abs.&nbsp;1 lit.&nbsp;b DSGVO). Bitte beachte, dass US-Behörden unter Umständen auf Daten zugreifen können.</p>
+        <p>Die genannten Anbieter haben ihren Sitz in den USA oder verarbeiten Daten auch dort. TVmaze nennt keinen Sitz; wir können daher nicht ausschließen, dass es Daten außerhalb der EU verarbeitet. Für die USA hat die Europäische Kommission am 10.&nbsp;Juli 2023 einen Angemessenheitsbeschluss erlassen (EU-US Data Privacy Framework), der für zertifizierte Unternehmen gilt. Nach eigenen Angaben sind Apple Inc., GitHub, Inc. und Cloudflare, Inc. zertifiziert. Trakt gibt an, Übermittlungen auf die Standardvertragsklauseln der Europäischen Kommission zu stützen. Soweit kein solcher Mechanismus greift, erfolgt die Übermittlung an Trakt, TMDB, die Wikimedia Foundation und TVmaze, weil sie für die von dir genutzten Funktionen erforderlich ist (Art.&nbsp;49 Abs.&nbsp;1 lit.&nbsp;b DSGVO). Bitte beachte, dass US-Behörden unter Umständen auf Daten zugreifen können.</p>
       </section>
 
       <section id="de-speicherdauer" data-toc-section>
@@ -286,7 +294,7 @@
           <li><strong>Zugangsschlüssel für Trakt:</strong> bis zur Abmeldung oder bis zum Löschen der App.</li>
           <li><strong>E-Mails an uns:</strong> bis deine Anfrage erledigt ist, längstens bis zum Ende gesetzlicher Aufbewahrungsfristen.</li>
           <li><strong>Absturzberichte und TestFlight-Daten:</strong> solange Apple sie bereitstellt bzw. bis zum Ende des jeweiligen Tests.</li>
-          <li><strong>Bei Trakt, TMDB, der Wikimedia Foundation, Apple, GitHub und Cloudflare:</strong> nach den Datenschutzerklärungen dieser Anbieter.</li>
+          <li><strong>Bei Trakt, TMDB, der Wikimedia Foundation, TVmaze, Apple, GitHub und Cloudflare:</strong> nach den Datenschutzerklärungen dieser Anbieter.</li>
         </ul>
       </section>
 
@@ -328,7 +336,7 @@
       <p class="eyebrow">Privacy</p>
       <h1 class="display">Privacy Policy</h1>
       <p class="lead">Seriel has no servers of its own, no user account, no ads and no analytics. This page says exactly which data still moves, where to, and why.</p>
-      <p class="stamp">Last updated: 16 November 2026 · <a class="text-link" href="#de" data-lang-set="de">Deutsche Fassung</a></p>
+      <p class="stamp">Last updated: 28 November 2026 · <a class="text-link" href="#de" data-lang-set="de">Deutsche Fassung</a></p>
     </div>
   </section>
 
@@ -356,7 +364,7 @@
           <ul>
             <li><strong>No account, no servers of our own.</strong> Your library (shows, progress, ratings, reviews, settings) is stored on your device, not with us. We have no access to it.</li>
             <li><strong>No ads, no tracking, no analytics SDKs.</strong> We don&rsquo;t sell data and we don&rsquo;t build profiles.</li>
-            <li><strong>Show information comes straight from Trakt and TMDB, links to streaming services from Wikidata.</strong> The app connects to their servers for it, so they see your IP address and what is being requested.</li>
+            <li><strong>Show information comes straight from Trakt and TMDB, links to streaming services from Wikidata, episode summaries for recaps from TVmaze.</strong> The app connects to their servers for it, so they see your IP address and what is being requested.</li>
             <li><strong>Only when you ask</strong> does Seriel import a public Trakt profile or (with Seriel&nbsp;Pro) sync with your Trakt account.</li>
             <li><strong>iCloud only for rewatches.</strong> With Seriel&nbsp;Pro, the app uses your own iCloud to keep track of which shows you&rsquo;re rewatching across your devices. That data sits in your Apple Account; we can&rsquo;t see it.</li>
             <li><strong>Apple handles purchases.</strong> We never receive payment details.</li>
@@ -455,10 +463,17 @@
         <p>Alerts about new episodes, seasons, renewals and endings are created locally on your device and scheduled through iOS. We run no push server and never receive a device token; only iCloud sync uses one, at Apple (section&nbsp;2.7). For the image in an alert, the app loads the poster from TMDB (section&nbsp;2.3). Alerts only appear if you allow them in iOS; you can switch them off per type in the app or entirely in iOS Settings. <strong>Legal basis:</strong> Art.&nbsp;6(1)(b) GDPR.</p>
 
         <h3>2.9 Background refresh</h3>
-        <p>If iOS allows it (&ldquo;Background App Refresh&rdquo;), the app occasionally updates your show information while closed and, if you&rsquo;re signed in, your Trakt sync. When iCloud reports a change from another device, the app fetches that in the background too. This involves the data described in sections&nbsp;2.2, 2.3, 2.6 and 2.7. You can turn it off under Settings &rsaquo; General &rsaquo; Background App Refresh.</p>
+        <p>If iOS allows it (&ldquo;Background App Refresh&rdquo;), the app occasionally updates your show information while closed and, if you&rsquo;re signed in, your Trakt sync. When iCloud reports a change from another device, the app fetches that in the background too. With Seriel&nbsp;Pro, the app also writes recaps at night for shows you haven&rsquo;t watched for a while (section&nbsp;2.10). This involves the data described in sections&nbsp;2.2, 2.3, 2.6, 2.7 and 2.10. You can turn it off under Settings &rsaquo; General &rsaquo; Background App Refresh.</p>
 
-        <h3>2.10 Review summaries with Apple Intelligence</h3>
-        <p>On devices with Apple Intelligence, the app summarises public reviews of a show that aren&rsquo;t marked as spoilers, using Apple&rsquo;s on-device language model (Foundation Models). The processing happens entirely on your device; the app sends no text to us or to Apple for it. This is not automated decision-making within the meaning of Art.&nbsp;22 GDPR.</p>
+        <h3>2.10 Recaps and summaries with Apple Intelligence</h3>
+        <p><strong>Recaps (Seriel&nbsp;Pro):</strong> When you come back to a show after a few weeks, on devices with Apple Intelligence the app writes a recap of the episodes you watched up to that point. It works from episode summaries by TVmaze, a freely accessible TV database. For this, the app loads the show&rsquo;s episode list from TVmaze when you open the page of such a show, and at night in the background for shows you haven&rsquo;t watched for a few weeks (section&nbsp;2.9). The following is transmitted:</p>
+        <ul>
+          <li>your IP address and technical connection data (such as the time, and the app and system version in the request header);</li>
+          <li>the show&rsquo;s TheTVDB or IMDb identifier, which the app received from TMDB beforehand.</li>
+        </ul>
+        <p>The request says nothing about which episodes you&rsquo;ve watched or anything else about you, your library or your device, and you don&rsquo;t need a TVmaze account. The app keeps the episode list on your device and usually asks about the same show again after a week at the earliest. TVmaze (<a href="https://www.tvmaze.com" rel="noopener">tvmaze.com</a>) names neither its operator nor its location; it processes the data as an independent controller under its <a href="https://www.tvmaze.com/site/privacy" rel="noopener">privacy policy</a>. <strong>Legal basis:</strong> Art.&nbsp;6(1)(b) GDPR.</p>
+        <p><strong>Review summaries:</strong> On devices with Apple Intelligence, the app also summarises public reviews of a show, leaving out anything marked as a spoiler.</p>
+        <p>Both are written by Apple&rsquo;s on-device language model (Foundation Models). The processing happens entirely on your device; the app sends no text to us or to Apple for it. This is not automated decision-making within the meaning of Art.&nbsp;22 GDPR.</p>
 
         <h3>2.11 Purchases (Seriel Pro)</h3>
         <p>You buy Seriel&nbsp;Pro through the App Store. Apple handles the purchase, payment, invoicing, Family Sharing, Ask to Buy and refunds, in the EU through Apple Distribution International Ltd., Hollyhill Industrial Estate, Hollyhill, Cork, Ireland, as an independent controller under <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple&rsquo;s privacy policy</a>. We receive no payment details and neither your name nor your email address. Apple gives us sales reports that don&rsquo;t identify you.</p>
@@ -502,6 +517,7 @@
               <tr><td>trakt, inc. (USA)</td><td>Show information, profile import, sync (Pro)</td><td>independent controller</td></tr>
               <tr><td>TMDB / TiVo Platform Technologies LLC (USA)</td><td>Images, supplementary data, streaming availability</td><td>independent controller</td></tr>
               <tr><td>Wikimedia Foundation, Inc. (USA)</td><td>Links to streaming services through Wikidata (Pro)</td><td>independent controller</td></tr>
+              <tr><td>TVmaze (operator and location not stated)</td><td>Episode summaries for recaps (Pro)</td><td>independent controller</td></tr>
               <tr><td>Apple Distribution International Ltd. (Ireland) and Apple Inc. (USA)</td><td>App Store, purchases, iCloud sync (Pro), diagnostics, TestFlight, backups</td><td>independent controller</td></tr>
               <tr><td>Apple (iCloud Mail)</td><td>Our mailbox</td><td>service provider</td></tr>
               <tr><td>GitHub, Inc. (USA)</td><td>Website hosting</td><td>service provider; security logs under its own responsibility</td></tr>
@@ -514,7 +530,7 @@
 
       <section id="en-transfers" data-toc-section>
         <h2>6. International transfers</h2>
-        <p>The providers above are based in the USA or also process data there. On 10&nbsp;July 2023 the European Commission adopted an adequacy decision for the USA (EU-US Data Privacy Framework) that covers certified companies. According to their own statements, Apple Inc., GitHub, Inc. and Cloudflare, Inc. are certified. Trakt states that it relies on the European Commission&rsquo;s standard contractual clauses. Where no such mechanism applies, data is transferred to Trakt, TMDB and the Wikimedia Foundation because this is necessary for the features you use (Art.&nbsp;49(1)(b) GDPR). Please note that US authorities may be able to access data in some circumstances.</p>
+        <p>The providers above are based in the USA or also process data there. TVmaze doesn&rsquo;t state its location, so we can&rsquo;t rule out that it processes data outside the EU. On 10&nbsp;July 2023 the European Commission adopted an adequacy decision for the USA (EU-US Data Privacy Framework) that covers certified companies. According to their own statements, Apple Inc., GitHub, Inc. and Cloudflare, Inc. are certified. Trakt states that it relies on the European Commission&rsquo;s standard contractual clauses. Where no such mechanism applies, data is transferred to Trakt, TMDB, the Wikimedia Foundation and TVmaze because this is necessary for the features you use (Art.&nbsp;49(1)(b) GDPR). Please note that US authorities may be able to access data in some circumstances.</p>
       </section>
 
       <section id="en-retention" data-toc-section>
@@ -525,7 +541,7 @@
           <li><strong>Trakt access tokens:</strong> until you sign out or delete the app.</li>
           <li><strong>Emails to us:</strong> until your request has been dealt with, at most until statutory retention periods end.</li>
           <li><strong>Crash reports and TestFlight data:</strong> for as long as Apple makes them available, or until the end of the test.</li>
-          <li><strong>At Trakt, TMDB, the Wikimedia Foundation, Apple, GitHub and Cloudflare:</strong> according to those providers&rsquo; privacy policies.</li>
+          <li><strong>At Trakt, TMDB, the Wikimedia Foundation, TVmaze, Apple, GitHub and Cloudflare:</strong> according to those providers&rsquo; privacy policies.</li>
         </ul>
       </section>
 
