@@ -23,6 +23,9 @@
   'use strict';
 
   var APP_STORE_URL = null; // e.g. 'https://apps.apple.com/app/id6760855284'
+  // At launch, also swap the big buttons for Apple's official "Download on the
+  // App Store" badge (self-hosted under /images/, unaltered), per Apple's
+  // App Store marketing guidelines.
 
   var root = document.documentElement;
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;

@@ -464,7 +464,10 @@ ul, ol { margin: 0; padding: 0; }
 .btn-ink:hover { box-shadow: var(--shadow-md); }
 .btn-small { min-height: 32px; padding: 0 14px; font-size: 13px; }
 
-/* "Coming soon" badge; site.js turns it into a store link once there is one. */
+/* "Coming soon" button; site.js turns it into a store link once there is one.
+   Deliberately one line of text, not a look-alike of Apple's two-line badge:
+   at launch, use Apple's official badge artwork instead (App Store marketing
+   guidelines allow no home-made badges). */
 .store {
   display: inline-flex;
   align-items: center;
@@ -479,20 +482,12 @@ ul, ol { margin: 0; padding: 0; }
   text-align: left;
 }
 .store svg { width: 22px; height: 22px; flex: none; }
-.store small {
-  display: block;
-  font-size: 11.5px;
-  font-weight: 500;
-  letter-spacing: .01em;
-  opacity: .72;
-}
-.store b { display: block; font-size: 17px; font-weight: 600; letter-spacing: -0.02em; }
+.store b { display: block; font-size: 16px; font-weight: 600; letter-spacing: -0.01em; }
 a.store { transition: transform .4s var(--ease), box-shadow .3s; }
 a.store:hover { box-shadow: var(--shadow-md); }
 a.store:active { transform: scale(.97); }
 .store-small { min-height: 34px; padding: 0 14px; gap: 6px; }
 .store-small b { font-size: 13px; }
-.store-small small { display: none; }
 .store-small svg { width: 15px; height: 15px; }
 
 .text-link {
