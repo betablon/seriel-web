@@ -21,7 +21,7 @@
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
     <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
-    <link rel="stylesheet" href="/css/site.css?v=20261117">
+    <link rel="stylesheet" href="/css/site.css?v=20261207">
     <script>
         // Before paint: mark JS on, pick the language (saved choice, else the browser's).
         (function () {
@@ -41,28 +41,14 @@
 <body>
 
 <!-- ================================================================ -->
-<!-- Sprite: icons and the lock-screen illustration used in the demos  -->
+<!-- Sprite: icons used in the demos                                 -->
 <!-- ================================================================ -->
 <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden">
-  <defs>
-    <linearGradient id="g-ferry-sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#070D1A"/><stop offset="1" stop-color="#1D2C4D"/>
-    </linearGradient>
-    <linearGradient id="g-ferry-sea" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#15233F"/><stop offset="1" stop-color="#050A14"/>
-    </linearGradient>
-    <radialGradient id="g-ferry-moon" cx=".26" cy=".26" r=".32">
-      <stop offset="0" stop-color="#F2E8C8" stop-opacity=".38"/><stop offset="1" stop-color="#F2E8C8" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-
   <!-- Icons: 24×24, drawn as strokes -->
   <symbol id="sb-signal" viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></symbol>
   <symbol id="sb-battery" viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3.2" fill="none" stroke="currentColor" stroke-opacity=".45"/><rect x="2" y="2" width="17" height="8" rx="2" fill="currentColor"/><rect x="24" y="4" width="2" height="4" rx="1" fill="currentColor" opacity=".45"/></symbol>
   <symbol id="i-xmark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol>
   <symbol id="i-updown" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 9.5l4-4 4 4M8 14.5l4 4 4-4"/></symbol>
-  <symbol id="i-flashlight" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M8 3h8v3.5l-2 3.5v11h-4V10L8 6.5z"/><path d="M8 6.5h8"/><circle cx="12" cy="14" r="1" fill="currentColor"/></symbol>
-  <symbol id="i-camera" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3.5 8.5a2 2 0 0 1 2-2h2.4l1.6-2.2h5l1.6 2.2h2.4a2 2 0 0 1 2 2v9.5a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z"/><circle cx="12" cy="13" r="3.6"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.6 4.6L19.2 7.5"/></symbol>
   <symbol id="i-gear" viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="8.1" stroke-width="3" stroke-dasharray="2.55 3.81"/><circle cx="12" cy="12" r="5.7" stroke-width="1.8"/><circle cx="12" cy="12" r="2.2" stroke-width="1.8"/></symbol>
   <symbol id="i-tv" viewBox="0 0 24 24"><rect x="2.5" y="3.5" width="19" height="13.5" rx="2.6" fill="currentColor"/><path d="M10 7.6v5.3l4.5-2.65z" fill="var(--icon-cut, #fff)"/><rect x="7.5" y="19" width="9" height="1.8" rx=".9" fill="currentColor"/></symbol>
@@ -79,7 +65,6 @@
   <symbol id="i-infinity" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7.4 9c-2.5 0-3.9 1.3-3.9 3s1.4 3 3.9 3c3.2 0 6-6 9.2-6 2.5 0 3.9 1.3 3.9 3s-1.4 3-3.9 3c-3.2 0-6-6-9.2-6z"/></symbol>
   <symbol id="i-sync" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4.6 11.2a7.5 7.5 0 0 1 13.1-4.4"/><path d="M18.4 3.4v3.9h-3.9"/><path d="M19.4 12.8a7.5 7.5 0 0 1-13.1 4.4"/><path d="M5.6 20.6v-3.9h3.9"/></symbol>
   <symbol id="i-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.75 5.7 6.25.86-4.55 4.37 1.1 6.22L12 16.97 6.45 19.95l1.1-6.22L3 9.36l6.25-.86z"/></symbol>
-  <symbol id="i-thumb" viewBox="0 0 24 24" fill="currentColor"><path d="M7.2 10.4l3.6-6.3c1.6 0 2.7 1.2 2.4 2.8l-.6 3.2h5.2c1.4 0 2.4 1.2 2.1 2.6l-1.3 6.1a2.4 2.4 0 0 1-2.3 1.9H7.2zM3 10.4h2.8v10.3H3z"/></symbol>
   <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="4.8" y="10.5" width="14.4" height="10" rx="2.6"/><path d="M8 10.5V7.8a4 4 0 0 1 8 0v2.7"/></symbol>
   <symbol id="i-iphone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="6.5" y="2.5" width="11" height="19" rx="3"/><path d="M10.3 5.3h3.4" stroke-linecap="round"/></symbol>
   <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 2.8l7.2 3v5.6c0 4.6-3.1 8.2-7.2 9.8-4.1-1.6-7.2-5.2-7.2-9.8V5.8z"/><path d="M8.8 12.2l2.3 2.3 4.2-4.4" stroke-linecap="round"/></symbol>
@@ -91,29 +76,19 @@
   <symbol id="i-ipad" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="2.5" width="17" height="19" rx="2.8"/><path d="M10.5 18.6h3" stroke-linecap="round"/></symbol>
   <symbol id="i-access" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="7.4" r="1.2" fill="currentColor" stroke="none"/><path d="M7.6 9.8l4.4 1 4.4-1M12 10.8v3.4M12 14.2l-2.2 3.8M12 14.2l2.2 3.8"/></symbol>
   <symbol id="i-flag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 21V3.8M5.5 4h11.5l-2.2 4 2.2 4H5.5"/></symbol>
-  <symbol id="i-calendar-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3.5" y="4.5" width="17" height="16" rx="3"/><path d="M3.5 9h17M12 12v6M9 15h6"/></symbol>
   <symbol id="i-renew" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19.2 12.3a7.2 7.2 0 1 1-2.2-5.4"/><path d="M19.2 3.8v3.9h-3.9"/></symbol>
   <symbol id="i-play-circle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M10 8.6v6.8l5.6-3.4z" fill="currentColor" stroke="none"/></symbol>
   <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v8.2M8.6 12.6L12 16l3.4-3.4"/></symbol>
   <symbol id="i-person" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.8 20.5c.9-3.8 3.8-6 7.2-6s6.3 2.2 7.2 6" stroke-linecap="round"/></symbol>
   <symbol id="i-history" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.8 12a8.2 8.2 0 1 0 2.4-5.8L3.8 8.6"/><path d="M3.8 4.4v4.2H8M12 8v4.4l2.8 1.8"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3.5 5.6c2.9-1.3 5.8-1.1 8.5.8 2.7-1.9 5.6-2.1 8.5-.8v13c-2.9-1.3-5.8-1.1-8.5.8-2.7-1.9-5.6-2.1-8.5-.8z"/><path d="M12 6.4v13" stroke-linecap="round"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.2 8h13.6l-.9 12.5H6.1z"/><path d="M8.8 10.5V7a3.2 3.2 0 0 1 6.4 0v3.5"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3.5 12.3V4.6a1.1 1.1 0 0 1 1.1-1.1h7.7l8.4 8.4a1.4 1.4 0 0 1 0 2l-6.6 6.6a1.4 1.4 0 0 1-2 0z"/><circle cx="8.2" cy="8.2" r="1.5" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-calendar-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 10.2V7.5a3 3 0 0 0-3-3h-11a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h3.8M3.5 9h17"/><circle cx="17" cy="17" r="4.5"/><path d="M17 14.8V17l1.5 1"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 14.5V3.5M8.4 7.1L12 3.5l3.6 3.6"/><path d="M8.5 10.5H7a2.5 2.5 0 0 0-2.5 2.5v5A2.5 2.5 0 0 0 7 20.5h10a2.5 2.5 0 0 0 2.5-2.5v-5a2.5 2.5 0 0 0-2.5-2.5h-1.5"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.4 2.5 3.6 5.5 3.6 9s-1.2 6.5-3.6 9c-2.4-2.5-3.6-5.5-3.6-9S9.6 5.5 12 3z"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 16L16 8M9.5 8H16v6.5"/></symbol>
 
-  <!-- Lock screen wallpaper (600×400, cropped to fit) -->
-  <symbol id="art-ferry" viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice">
-    <rect width="600" height="270" fill="url(#g-ferry-sky)"/>
-    <rect y="266" width="600" height="134" fill="url(#g-ferry-sea)"/>
-    <rect width="600" height="400" fill="url(#g-ferry-moon)"/>
-    <circle cx="156" cy="104" r="24" fill="#F3EAD0"/>
-    <g fill="#F3EAD0" opacity=".7"><circle cx="60" cy="60" r="1.4"/><circle cx="260" cy="44" r="1.2"/><circle cx="340" cy="90" r="1"/><circle cx="470" cy="52" r="1.4"/><circle cx="540" cy="120" r="1"/><circle cx="420" cy="150" r="1"/><circle cx="96" cy="170" r="1"/></g>
-    <path d="M0 266c100-6 200-2 600-4v8L0 272z" fill="#0A1222"/>
-    <path d="M300 262h220l-14 22H314z" fill="#04070D"/>
-    <rect x="336" y="238" width="150" height="25" rx="3" fill="#080C16"/>
-    <rect x="420" y="222" width="46" height="18" rx="2" fill="#080C16"/>
-    <rect x="372" y="214" width="12" height="26" fill="#080C16"/>
-    <g fill="#F7C873"><rect x="346" y="246" width="8" height="6" rx="1"/><rect x="360" y="246" width="8" height="6" rx="1"/><rect x="374" y="246" width="8" height="6" rx="1"/><rect x="388" y="246" width="8" height="6" rx="1"/><rect x="416" y="246" width="8" height="6" rx="1"/><rect x="430" y="246" width="8" height="6" rx="1"/><rect x="444" y="246" width="8" height="6" rx="1"/><rect x="458" y="246" width="8" height="6" rx="1"/><rect x="426" y="228" width="8" height="5" rx="1"/><rect x="440" y="228" width="8" height="5" rx="1"/><rect x="454" y="228" width="6" height="5" rx="1"/></g>
-    <g fill="#F7C873" opacity=".32"><rect x="340" y="292" width="130" height="2" rx="1"/><rect x="352" y="302" width="104" height="2" rx="1"/><rect x="366" y="314" width="78" height="2" rx="1"/><rect x="380" y="328" width="50" height="2" rx="1"/></g>
-    <g fill="#F3EAD0" opacity=".28"><rect x="132" y="290" width="48" height="2" rx="1"/><rect x="140" y="304" width="32" height="2" rx="1"/><rect x="146" y="320" width="20" height="2" rx="1"/></g>
-  </symbol>
 
 
 
@@ -212,9 +187,9 @@
     <div class="stage" aria-hidden="false">
 
       <!-- Search -->
-      <div class="phone phone-side phone-left stage-in" role="img" data-label-en="Seriel’s Search tab: browse by genre and swipe through what others are watching." data-label-de="Der Tab Suche in Seriel: nach Genre stöbern und durchblättern, was andere schauen." aria-label="Seriel’s Search tab: browse by genre and swipe through what others are watching.">
+      <div class="phone phone-side phone-left stage-in" role="img" data-label-en="Seriel’s Search tab, browsing Comedy: show posters with how many people are watching each one." data-label-de="Der Tab Suche in Seriel beim Stöbern in Comedy: Serienposter mit der Zahl der Leute, die sie gerade schauen." aria-label="Seriel’s Search tab, browsing Comedy: show posters with how many people are watching each one.">
         <div class="screen shot">
-          <img class="shot-img" src="/images/shots/iphone-discover-660.webp" srcset="/images/shots/iphone-discover-660.webp 660w, /images/shots/iphone-discover-990.webp 990w" sizes="(max-width: 480px) 290px, 330px" width="660" height="1434" alt="" decoding="async">
+          <img class="shot-img" src="/images/screens/iphone-discover-660.webp" srcset="/images/screens/iphone-discover-660.webp 660w, /images/screens/iphone-discover-990.webp 990w" sizes="(max-width: 480px) 290px, 330px" width="660" height="1434" alt="" decoding="async">
           <div class="island"></div>
         </div>
       </div>
@@ -222,15 +197,15 @@
       <!-- Today -->
       <div class="phone phone-main stage-in" role="img" data-label-en="Seriel’s Today tab: the next episode of Severance with a check to mark it watched, and your next episodes below." data-label-de="Der Tab Heute in Seriel: die nächste Folge von Severance mit einem Haken zum Abhaken, darunter deine nächsten Folgen." aria-label="Seriel’s Today tab: the next episode of Severance with a check to mark it watched, and your next episodes below.">
         <div class="screen shot">
-          <img class="shot-img" src="/images/shots/iphone-today-660.webp" srcset="/images/shots/iphone-today-660.webp 660w, /images/shots/iphone-today-990.webp 990w" sizes="(max-width: 480px) 290px, 330px" width="660" height="1434" alt="" decoding="async" fetchpriority="high">
+          <img class="shot-img" src="/images/screens/iphone-today-660.webp" srcset="/images/screens/iphone-today-660.webp 660w, /images/screens/iphone-today-990.webp 990w" sizes="(max-width: 480px) 290px, 330px" width="660" height="1434" alt="" decoding="async" fetchpriority="high">
           <div class="island"></div>
         </div>
       </div>
 
       <!-- Show page -->
-      <div class="phone phone-side phone-right stage-in" role="img" data-label-en="The Slow Horses page in Seriel: the show’s artwork with its next episode and a check, then the synopsis and episodes." data-label-de="Die Seite von Slow Horses in Seriel: das Artwork der Serie mit der nächsten Folge und einem Haken, darunter Inhalt und Folgen." aria-label="The Slow Horses page in Seriel: the show’s artwork with its next episode and a check, then the synopsis and episodes.">
+      <div class="phone phone-side phone-right stage-in" role="img" data-label-en="The Slow Horses page in Seriel: the show’s artwork with its next episode and a check, then the story so far and the synopsis." data-label-de="Die Seite von Slow Horses in Seriel: das Artwork der Serie mit der nächsten Folge und einem Haken, darunter „Was bisher geschah“ und der Inhalt." aria-label="The Slow Horses page in Seriel: the show’s artwork with its next episode and a check, then the story so far and the synopsis.">
         <div class="screen shot">
-          <img class="shot-img" src="/images/shots/iphone-show-660.webp" srcset="/images/shots/iphone-show-660.webp 660w, /images/shots/iphone-show-990.webp 990w" sizes="(max-width: 480px) 290px, 330px" width="660" height="1434" alt="" decoding="async">
+          <img class="shot-img" src="/images/screens/iphone-show-660.webp" srcset="/images/screens/iphone-show-660.webp 660w, /images/screens/iphone-show-990.webp 990w" sizes="(max-width: 480px) 290px, 330px" width="660" height="1434" alt="" decoding="async">
           <div class="island"></div>
         </div>
       </div>
@@ -286,17 +261,17 @@
           <h2 class="h2" id="today-title"><span lang="en">Pick up right where you left off.</span><span lang="de">Weiter, genau da, wo du aufgehört hast.</span></h2>
         </div>
         <p class="lead">
-          <span lang="en">Today opens on the next episode of the show you&rsquo;re in the middle of, with the rest of your queue lined up behind it. Watched it? One tap on the check, then say how it was.</span>
-          <span lang="de">Heute öffnet mit der nächsten Folge der Serie, in der du gerade steckst, dahinter wartet der Rest deiner Liste. Gesehen? Ein Tipp auf den Haken, dann sag, wie sie war.</span>
+          <span lang="en">Today opens on the next episode of the show you&rsquo;re in the middle of, with the rest of your queue lined up behind it. Watched it? One tap on the check, then say how it was. Further down, the same week in years gone by.</span>
+          <span lang="de">Heute öffnet mit der nächsten Folge der Serie, in der du gerade steckst, dahinter wartet der Rest deiner Liste. Gesehen? Ein Tipp auf den Haken, dann sag, wie sie war. Weiter unten wartet dieselbe Woche aus früheren Jahren.</span>
         </p>
       </div>
 
-      <div class="panel device-panel reveal-scale">
+      <div class="panel device-panel device-pair reveal-scale">
         <div class="device">
           <div class="phone" role="group" data-label-en="Seriel on iPhone: the Today tab" data-label-de="Seriel auf dem iPhone: der Tab Heute" aria-label="Seriel on iPhone: the Today tab">
             <div class="screen shot" data-demo="today">
-              <img class="shot-img" src="/images/shots/iphone-today-660.webp" srcset="/images/shots/iphone-today-660.webp 660w, /images/shots/iphone-today-990.webp 990w" sizes="(max-width: 480px) 290px, 330px" width="660" height="1434" alt="" decoding="async" loading="lazy">
-              <img class="shot-img shot-b" src="/images/shots/iphone-today-marked-660.webp" srcset="/images/shots/iphone-today-marked-660.webp 660w, /images/shots/iphone-today-marked-990.webp 990w" sizes="(max-width: 480px) 290px, 330px" width="660" height="1434" alt="" decoding="async" loading="lazy">
+              <img class="shot-img" src="/images/screens/iphone-today-660.webp" srcset="/images/screens/iphone-today-660.webp 660w, /images/screens/iphone-today-990.webp 990w" sizes="(max-width: 480px) 290px, 330px" width="660" height="1434" alt="" decoding="async" loading="lazy">
+              <img class="shot-img shot-b" src="/images/screens/iphone-today-marked-660.webp" srcset="/images/screens/iphone-today-marked-660.webp 660w, /images/screens/iphone-today-marked-990.webp 990w" sizes="(max-width: 480px) 290px, 330px" width="660" height="1434" alt="" decoding="async" loading="lazy">
               <div class="island"></div>
               <button class="hotspot hotspot-check" type="button" style="--x:90.45%;--y:54.18%;--s:10%" data-today-check data-label-en="Mark Severance S02E05 watched" data-label-de="Severance S02E05 als gesehen markieren" aria-label="Mark Severance S02E05 watched"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.6 4.6L19.2 7.5"/></svg></button>
               <div class="hotspot-layer" role="group" data-today-rate data-label-en="Rate Severance S02E05" data-label-de="Severance S02E05 bewerten" aria-label="Rate Severance S02E05" hidden>
@@ -312,17 +287,28 @@
           <p class="try-hint"><span lang="en">Try it: tap the check.</span><span lang="de">Probier es aus: Tippe auf den Haken.</span></p>
         </div>
 
-        <ul class="facts">
-          <li class="reveal" style="--d:0"><svg aria-hidden="true"><use href="#i-play-circle"/></svg><div><b><span lang="en">One tap to mark it</span><span lang="de">Ein Tipp zum Abhaken</span></b><span lang="en">The same check everywhere: on Today, on your queue and on every episode. Today moves straight on to the next one.</span><span lang="de">Derselbe Haken überall: auf Heute, in deiner Liste und bei jeder Folge. Heute springt sofort zur nächsten.</span></div></li>
-          <li class="reveal" style="--d:1"><svg aria-hidden="true"><use href="#i-star"/></svg><div><b><span lang="en">Rate while it&rsquo;s fresh</span><span lang="de">Bewerten, solange es frisch ist</span></b><span lang="en">Half stars included. Your ratings build your record and your Hall of Fame.</span><span lang="de">Halbe Sterne inklusive. Deine Bewertungen ergeben deine Bilanz und deine Hall of Fame.</span></div></li>
-          <li class="reveal" style="--d:2"><svg aria-hidden="true"><use href="#i-history"/></svg><div><b><span lang="en">On this day</span><span lang="de">An diesem Tag</span></b><span lang="en">Years later, Today remembers the day you finished a show.</span><span lang="de">Jahre später erinnert dich Heute an den Tag, an dem du eine Serie beendet hast.</span></div></li>
-        </ul>
+        <div class="device device-second">
+          <div class="phone" role="img" data-label-en="Further down Seriel’s Today tab: This week, over the years, with The Office, which you finished in this week two years ago." data-label-de="Weiter unten im Tab Heute: „Diese Woche in früheren Jahren“, mit The Office, das du in dieser Woche vor zwei Jahren beendet hast." aria-label="Further down Seriel’s Today tab: This week, over the years, with The Office, which you finished in this week two years ago.">
+            <div class="screen shot">
+              <img class="shot-img" src="/images/screens/iphone-archive-660.webp" srcset="/images/screens/iphone-archive-660.webp 660w, /images/screens/iphone-archive-990.webp 990w" sizes="(max-width: 480px) 290px, 330px" width="660" height="1434" alt="" decoding="async" loading="lazy">
+              <div class="island"></div>
+            </div>
+          </div>
+          <p class="try-hint quiet"><span lang="en">This week, over the years.</span><span lang="de">Diese Woche in früheren Jahren.</span></p>
+        </div>
       </div>
+
+      <ul class="facts feature-grid">
+        <li class="reveal" style="--d:0"><svg aria-hidden="true"><use href="#i-play-circle"/></svg><div><b><span lang="en">One tap to mark it</span><span lang="de">Ein Tipp zum Abhaken</span></b><span lang="en">The same check everywhere: on Today, on your queue and on every episode. Today moves straight on to the next one.</span><span lang="de">Derselbe Haken überall: auf Heute, in deiner Liste und bei jeder Folge. Heute springt sofort zur nächsten.</span></div></li>
+        <li class="reveal" style="--d:1"><svg aria-hidden="true"><use href="#i-star"/></svg><div><b><span lang="en">Rate while it&rsquo;s fresh</span><span lang="de">Bewerten, solange es frisch ist</span></b><span lang="en">Half stars included. Your ratings build your record and your Hall of Fame.</span><span lang="de">Halbe Sterne inklusive. Deine Bewertungen ergeben deine Bilanz und deine Hall of Fame.</span></div></li>
+        <li class="reveal" style="--d:2"><svg aria-hidden="true"><use href="#i-history"/></svg><div><b><span lang="en">This week, over the years</span><span lang="de">Diese Woche in früheren Jahren</span></b><span lang="en">What you watched in this same week last year, and the shows you started or finished then.</span><span lang="de">Was du letztes Jahr in derselben Woche geschaut hast, und welche Serien du da angefangen oder beendet hast.</span></div></li>
+        <li class="reveal" style="--d:3"><svg aria-hidden="true"><use href="#i-calendar-clock"/></svg><div><b><span lang="en">Look back five years</span><span lang="de">Fünf Jahre zurückblicken</span> <span class="pro">Pro</span></b><span lang="en">Page back through this week in each of the last five years, not just last year.</span><span lang="de">Blättere durch diese Woche in jedem der letzten fünf Jahre, nicht nur im letzten.</span></div></li>
+      </ul>
     </div>
   </section>
 
   <!-- ============================================================== -->
-  <!-- Schedule + alerts                                              -->
+  <!-- Schedule and alerts                                            -->
   <!-- ============================================================== -->
   <section class="section" id="schedule" aria-labelledby="schedule-title">
     <div class="wrap">
@@ -337,43 +323,33 @@
         </p>
       </div>
 
-      <div class="panel device-panel device-duo reveal-scale" data-observe>
+      <div class="panel device-panel device-pair reveal-scale">
         <div class="device">
-          <div class="phone" role="img" data-label-en="Seriel on iPhone: the Schedule tab, with this week’s days, today’s new episode of Abbott Elementary and tomorrow’s air times." data-label-de="Seriel auf dem iPhone: der Tab Programm mit den Tagen dieser Woche, der neuen Folge von Abbott Elementary heute und den Sendezeiten von morgen." aria-label="Seriel on iPhone: the Schedule tab, with this week’s days, today’s new episode of Abbott Elementary and tomorrow’s air times.">
+          <div class="phone" role="img" data-label-en="Seriel on iPhone: the Schedule tab, with this week’s days, tomorrow’s season premiere of Only Murders in the Building and Wednesday’s air times." data-label-de="Seriel auf dem iPhone: der Tab Programm mit den Tagen dieser Woche, der Staffelpremiere von Only Murders in the Building morgen und den Sendezeiten am Mittwoch." aria-label="Seriel on iPhone: the Schedule tab, with this week’s days, tomorrow’s season premiere of Only Murders in the Building and Wednesday’s air times.">
             <div class="screen shot">
-              <img class="shot-img" src="/images/shots/iphone-schedule-660.webp" srcset="/images/shots/iphone-schedule-660.webp 660w, /images/shots/iphone-schedule-990.webp 990w" sizes="(max-width: 480px) 290px, 330px" width="660" height="1434" alt="" decoding="async" loading="lazy">
+              <img class="shot-img" src="/images/screens/iphone-schedule-660.webp" srcset="/images/screens/iphone-schedule-660.webp 660w, /images/screens/iphone-schedule-990.webp 990w" sizes="(max-width: 480px) 290px, 330px" width="660" height="1434" alt="" decoding="async" loading="lazy">
               <div class="island"></div>
             </div>
           </div>
           <p class="try-hint quiet"><span lang="en">Air times in your time zone.</span><span lang="de">Sendezeiten in deiner Zeitzone.</span></p>
         </div>
 
-        <div class="device device-lock">
-          <div class="phone" role="img" data-label-en="An iPhone lock screen with three notifications from Seriel: Now Airing, Coming Up and Renewed." data-label-de="Ein iPhone-Sperrbildschirm mit drei Mitteilungen von Seriel: Läuft jetzt, Demnächst und Verlängert." aria-label="An iPhone lock screen with three notifications from Seriel: Now Airing, Coming Up and Renewed.">
-            <div class="screen lock">
-              <svg class="art" aria-hidden="true"><use href="#art-ferry"/></svg>
+        <div class="device device-second">
+          <div class="phone" role="img" data-label-en="An iPhone lock screen with five notifications from Seriel: two episodes airing now, The Pitt’s return date, a price drop and a renewal." data-label-de="Ein iPhone-Sperrbildschirm mit fünf Mitteilungen von Seriel: zwei Folgen, die gerade laufen, die Rückkehr von The Pitt, eine Preissenkung und eine Verlängerung." aria-label="An iPhone lock screen with five notifications from Seriel: two episodes airing now, The Pitt’s return date, a price drop and a renewal.">
+            <div class="screen shot">
+              <img class="shot-img" src="/images/screens/iphone-lock-660.webp" srcset="/images/screens/iphone-lock-660.webp 660w, /images/screens/iphone-lock-990.webp 990w" sizes="(max-width: 480px) 290px, 330px" width="660" height="1434" alt="" decoding="async" loading="lazy">
               <div class="island"></div>
-              <div class="statusbar on-dark" aria-hidden="true"><span></span><span class="sb-icons"><svg viewBox="0 0 18 12"><use href="#sb-signal"/></svg><svg viewBox="0 0 26 12"><use href="#sb-battery"/></svg></span></div>
-              <div class="lock-date" data-date="lock">Wednesday 14 October</div>
-              <div class="lock-time"><span lang="en">9:00</span><span lang="de">21:00</span></div>
-              <div class="notes">
-                <div class="note"><img src="/images/app-icon-192.png" alt=""><div><b><span lang="en">Now Airing</span><span lang="de">Läuft jetzt</span></b><p>Abbott Elementary S06E06</p></div><time><span lang="en">now</span><span lang="de">jetzt</span></time></div>
-                <div class="note"><img src="/images/app-icon-192.png" alt=""><div><b><span lang="en">Coming Up</span><span lang="de">Demnächst</span></b><p><span lang="en">Only Murders in the Building returns for Season 6 on 8 December</span><span lang="de">Only Murders in the Building kehrt am 8. Dezember mit Staffel 6 zurück</span></p></div><time><span lang="en">2h ago</span><span lang="de">vor 2 Std.</span></time></div>
-                <div class="note"><img src="/images/app-icon-192.png" alt=""><div><b><span lang="en">Renewed</span><span lang="de">Verlängert</span></b><p><span lang="en">Slow Horses is coming back</span><span lang="de">Slow Horses kommt zurück</span></p></div><time><span lang="en">Yesterday</span><span lang="de">Gestern</span></time></div>
-              </div>
-              <div class="lock-actions" aria-hidden="true"><span><svg><use href="#i-flashlight"/></svg></span><span><svg><use href="#i-camera"/></svg></span></div>
-              <div class="home-bar" aria-hidden="true"></div>
             </div>
           </div>
           <p class="try-hint quiet"><span lang="en">Alerts arrive once, at air time.</span><span lang="de">Mitteilungen kommen einmal, zur Sendezeit.</span></p>
         </div>
       </div>
 
-      <ul class="alert-kinds reveal">
-        <li><svg aria-hidden="true"><use href="#i-play-circle"/></svg><span lang="en">New episodes</span><span lang="de">Neue Folgen</span></li>
-        <li><svg aria-hidden="true"><use href="#i-calendar-plus"/></svg><span lang="en">New seasons</span><span lang="de">Neue Staffeln</span></li>
-        <li><svg aria-hidden="true"><use href="#i-renew"/></svg><span lang="en">Renewals</span><span lang="de">Verlängerungen</span></li>
-        <li><svg aria-hidden="true"><use href="#i-flag"/></svg><span lang="en">Finales and cancellations</span><span lang="de">Finale und Absetzungen</span></li>
+      <ul class="facts feature-grid">
+        <li class="reveal" style="--d:0"><svg aria-hidden="true"><use href="#i-calendar"/></svg><div><b><span lang="en">Your week, day by day</span><span lang="de">Deine Woche, Tag für Tag</span></b><span lang="en">Every new episode of your shows, with its air time in your time zone and where it&rsquo;s on.</span><span lang="de">Jede neue Folge deiner Serien, mit Sendezeit in deiner Zeitzone und dem Sender oder Dienst.</span></div></li>
+        <li class="reveal" style="--d:1"><svg aria-hidden="true"><use href="#i-clock"/></svg><div><b><span lang="en">Alerts at air time</span><span lang="de">Mitteilungen zur Sendezeit</span></b><span lang="en">One alert when an episode is out, and news of new seasons, renewals, finales and cancellations.</span><span lang="de">Eine Mitteilung, wenn eine Folge da ist, dazu neue Staffeln, Verlängerungen, Finale und Absetzungen.</span></div></li>
+        <li class="reveal" style="--d:2"><svg aria-hidden="true"><use href="#i-bell"/></svg><div><b><span lang="en">Alerts for every show</span><span lang="de">Mitteilungen für jede Serie</span> <span class="pro">Pro</span></b><span lang="en">Free alerts cover the ten shows you&rsquo;re actively watching. Pro covers your whole library.</span><span lang="de">Kostenlos für die zehn Serien, die du aktiv schaust. Mit Pro für deine ganze Bibliothek.</span></div></li>
+        <li class="reveal" style="--d:3"><svg aria-hidden="true"><use href="#i-tag"/></svg><div><b><span lang="en">Price drops</span><span lang="de">Preissenkungen</span> <span class="pro">Pro</span></b><span lang="en">A heads-up when a season of one of your shows gets cheaper on Apple TV.</span><span lang="de">Ein Hinweis, wenn eine Staffel einer deiner Serien bei Apple TV günstiger wird.</span></div></li>
       </ul>
     </div>
   </section>
@@ -398,8 +374,8 @@
         <div class="device">
           <div class="phone" role="group" data-label-en="Seriel on iPhone: the Library tab" data-label-de="Seriel auf dem iPhone: der Tab Bibliothek" aria-label="Seriel on iPhone: the Library tab">
             <div class="screen shot" data-demo="library">
-              <img class="shot-img" src="/images/shots/iphone-library-660.webp" srcset="/images/shots/iphone-library-660.webp 660w, /images/shots/iphone-library-990.webp 990w" sizes="(max-width: 480px) 290px, 330px" width="660" height="1434" alt="" decoding="async" loading="lazy">
-              <img class="shot-img shot-b" src="/images/shots/iphone-finished-660.webp" srcset="/images/shots/iphone-finished-660.webp 660w, /images/shots/iphone-finished-990.webp 990w" sizes="(max-width: 480px) 290px, 330px" width="660" height="1434" alt="" decoding="async" loading="lazy">
+              <img class="shot-img" src="/images/screens/iphone-library-660.webp" srcset="/images/screens/iphone-library-660.webp 660w, /images/screens/iphone-library-990.webp 990w" sizes="(max-width: 480px) 290px, 330px" width="660" height="1434" alt="" decoding="async" loading="lazy">
+              <img class="shot-img shot-b" src="/images/screens/iphone-finished-660.webp" srcset="/images/screens/iphone-finished-660.webp 660w, /images/screens/iphone-finished-990.webp 990w" sizes="(max-width: 480px) 290px, 330px" width="660" height="1434" alt="" decoding="async" loading="lazy">
               <div class="island"></div>
               <div class="hotspot-layer" role="tablist" data-label-en="Library filters" data-label-de="Bibliotheksfilter" aria-label="Library filters">
                 <button class="hotspot hotspot-pill" type="button" role="tab" aria-selected="true" style="--x:17.73%;--y:19.35%;--w:26.8%;--h:3.7%" data-shelf-tab="a">Watching</button>
@@ -417,11 +393,34 @@
           <li class="reveal" style="--d:3"><svg aria-hidden="true"><use href="#i-flag"/></svg><div><b><span lang="en">Finished</span><span lang="de">Beendet</span></b><span lang="en">Your record, your Hall of Fame and every show you completed, sorted by your rating.</span><span lang="de">Deine Bilanz, deine Hall of Fame und jede beendete Serie, sortiert nach deiner Bewertung.</span></div></li>
         </ul>
       </div>
+
+      <div class="panel feature-panel reveal-scale">
+        <div class="feature-copy">
+          <p class="feature-k"><svg aria-hidden="true"><use href="#i-renew"/></svg><span lang="en">Log rewatches</span><span lang="de">Nochmal schauen</span> <span class="pro">Pro</span></p>
+          <h3><span lang="en">Watching it again? Every time counts.</span><span lang="de">Nochmal von vorn? Jedes Mal zählt.</span></h3>
+          <p><span lang="en">Start a rewatch on a show you&rsquo;ve finished. Seriel lines it up again from the first episode, and every episode keeps the date of each time you watched it, first time included.</span><span lang="de">Starte bei einer beendeten Serie &bdquo;Nochmal schauen&ldquo;. Seriel stellt sie dir wieder ab der ersten Folge hin, und jede Folge behält das Datum jedes Mal, an dem du sie gesehen hast, auch das vom ersten Mal.</span></p>
+        </div>
+        <div class="rw-card" role="img" data-label-en="A rewatch of The Office in Seriel: 2 of 201 episodes rewatched, S01E03 next, and S01E02 with three dates: watched in March 2019, rewatched in January 2022 and today." data-label-de="Ein erneutes Anschauen von The Office in Seriel: 2 von 201 Folgen erneut gesehen, als Nächstes S01E03, und S01E02 mit drei Daten: gesehen im März 2019, nochmal geschaut im Januar 2022 und heute." aria-label="A rewatch of The Office in Seriel: 2 of 201 episodes rewatched, S01E03 next, and S01E02 with three dates: watched in March 2019, rewatched in January 2022 and today.">
+          <div class="rw-k"><svg aria-hidden="true"><use href="#i-renew"/></svg><span lang="en">The full run</span><span lang="de">Die ganze Serie</span> <i>·</i> <span lang="en">Rewatching</span><span lang="de">Nochmal schauen</span></div>
+          <div class="rw-title">The Office</div>
+          <div class="rw-bar"><i></i></div>
+          <div class="rw-meta"><span lang="en">2 of 201 rewatched</span><span lang="de">2 von 201 erneut gesehen</span></div>
+          <div class="rw-next"><small><span lang="en">Next in your rewatch</span><span lang="de">Als Nächstes beim erneuten Anschauen</span></small><b>S01E03 · Health Care</b></div>
+          <div class="rw-ep">
+            <b>S01E02 · Diversity Day</b>
+            <ul>
+              <li><span lang="en">Watched</span><span lang="de">Gesehen</span><time><span lang="en">12 March 2019</span><span lang="de">12. März 2019</span></time></li>
+              <li><span lang="en">Rewatched</span><span lang="de">Nochmal geschaut</span><time><span lang="en">4 January 2022</span><span lang="de">4. Januar 2022</span></time></li>
+              <li class="now"><span lang="en">Rewatched</span><span lang="de">Nochmal geschaut</span><time><span lang="en">Today</span><span lang="de">Heute</span></time></li>
+            </ul>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
   <!-- ============================================================== -->
-  <!-- Show pages + spoilers                                          -->
+  <!-- Show pages                                                     -->
   <!-- ============================================================== -->
   <section class="section" id="shows" aria-labelledby="shows-title">
     <div class="wrap">
@@ -431,57 +430,86 @@
           <h2 class="h2" id="shows-title"><span lang="en">Every show, without the spoilers.</span><span lang="de">Jede Serie. Ohne Spoiler.</span></h2>
         </div>
         <p class="lead">
-          <span lang="en">Seasons, episodes, cast and what people think, set around the artwork. Turn on Hide spoilers and Seriel blurs stills, holds back episode titles and covers synopses until you&rsquo;ve watched them.</span>
-          <span lang="de">Staffeln, Folgen, Besetzung und was andere denken, rund um das Artwork. Mit &bdquo;Spoiler ausblenden&ldquo; verschwimmen Standbilder, Folgentitel bleiben zurück und Inhaltsangaben verdeckt, bis du die Folge gesehen hast.</span>
+          <span lang="en">Seasons, episodes, cast and what people think, set around the artwork. Back after a break? Read the story so far. And with Hide spoilers on, nothing you haven&rsquo;t watched gives itself away.</span>
+          <span lang="de">Staffeln, Folgen, Besetzung und was andere denken, rund um das Artwork. Nach einer Pause zurück? Lies, was bisher geschah. Und mit &bdquo;Spoiler ausblenden&ldquo; verrät sich nichts, was du noch nicht gesehen hast.</span>
         </p>
       </div>
 
       <div class="panel device-panel reveal-scale">
         <div class="device">
-          <div class="phone" role="img" data-label-en="Seriel on iPhone: the Slow Horses page, with season 6, its synopsis and the episode you’re up to." data-label-de="Seriel auf dem iPhone: die Seite von Slow Horses mit Staffel 6, ihrem Inhalt und der Folge, bei der du bist." aria-label="Seriel on iPhone: the Slow Horses page, with season 6, its synopsis and the episode you’re up to.">
+          <div class="phone" role="img" data-label-en="Seriel on iPhone: the Slow Horses page, with the episode you’re up to, the story so far and the synopsis." data-label-de="Seriel auf dem iPhone: die Seite von Slow Horses mit der Folge, bei der du bist, „Was bisher geschah“ und dem Inhalt." aria-label="Seriel on iPhone: the Slow Horses page, with the episode you’re up to, the story so far and the synopsis.">
             <div class="screen shot">
-              <img class="shot-img" src="/images/shots/iphone-episodes-660.webp" srcset="/images/shots/iphone-episodes-660.webp 660w, /images/shots/iphone-episodes-990.webp 990w" sizes="(max-width: 480px) 290px, 330px" width="660" height="1434" alt="" decoding="async" loading="lazy">
+              <img class="shot-img" src="/images/screens/iphone-show-660.webp" srcset="/images/screens/iphone-show-660.webp 660w, /images/screens/iphone-show-990.webp 990w" sizes="(max-width: 480px) 290px, 330px" width="660" height="1434" alt="" decoding="async" loading="lazy">
               <div class="island"></div>
             </div>
           </div>
         </div>
 
-        <div class="device-side">
-          <div class="ios-group reveal">
-            <div class="ios-group-head"><span lang="en">Settings</span><span lang="de">Einstellungen</span> <span aria-hidden="true">&rsaquo;</span> <span lang="en">Pro tools</span><span lang="de">Pro-Werkzeuge</span></div>
-            <div class="ios-group-card">
-              <div class="ios-row">
-                <span class="ios-icon"><svg aria-hidden="true"><use href="#i-eye-slash"/></svg></span>
-                <div><b><span lang="en">Hide spoilers</span><span lang="de">Spoiler ausblenden</span></b><p><span lang="en">Blur unwatched stills, redact descriptions and hold back episode titles until you&rsquo;ve watched.</span><span lang="de">Ungesehene Standbilder verwischen, Inhaltsangaben verdecken und Folgentitel zurückhalten, bis du sie gesehen hast.</span></p></div>
-                <span class="pro-tag">PRO</span>
-              </div>
-            </div>
-          </div>
-          <div class="control-card summary-card reveal" style="--d:1">
-            <div class="sc-head"><svg aria-hidden="true"><use href="#i-sparkles"/></svg><span lang="en">Review summary</span><span lang="de">Zusammenfassung der Rezensionen</span></div>
-            <div class="summary-cols">
-              <ul class="pos">
-                <li><svg aria-hidden="true"><use href="#i-thumb"/></svg>Tense, slow-burn mystery</li>
-                <li><svg aria-hidden="true"><use href="#i-thumb"/></svg>Gorgeous night photography</li>
-                <li><svg aria-hidden="true"><use href="#i-thumb"/></svg>Strong ensemble cast</li>
-              </ul>
-              <ul class="neg">
-                <li><svg aria-hidden="true" style="transform:rotate(180deg)"><use href="#i-thumb"/></svg>Middle episodes drag</li>
-                <li><svg aria-hidden="true" style="transform:rotate(180deg)"><use href="#i-thumb"/></svg>Too many side plots</li>
-                <li><svg aria-hidden="true" style="transform:rotate(180deg)"><use href="#i-thumb"/></svg>Rushed final reveal</li>
-              </ul>
-            </div>
-            <p class="summary-foot"><span lang="en">Summarised on your iPhone with Apple Intelligence.</span><span lang="de">Auf deinem iPhone mit Apple Intelligence zusammengefasst.</span></p>
-          </div>
-        </div>
+        <ul class="facts">
+        <li class="reveal" style="--d:0"><svg aria-hidden="true"><use href="#i-book"/></svg><div><b><span lang="en">The story so far</span><span lang="de">Was bisher geschah</span> <span class="pro">Pro</span></b><span lang="en">Come back after weeks away and Seriel recaps each season up to your next episode, written on your device with Apple Intelligence.</span><span lang="de">Kommst du nach Wochen zurück, fasst Seriel jede Staffel bis zu deiner nächsten Folge zusammen, geschrieben auf deinem Gerät mit Apple Intelligence.</span></div></li>
+        <li class="reveal" style="--d:1"><svg aria-hidden="true"><use href="#i-eye-slash"/></svg><div><b><span lang="en">Hide spoilers</span><span lang="de">Spoiler ausblenden</span> <span class="pro">Pro</span></b><span lang="en">Blurred stills, held-back episode titles and covered synopses until you&rsquo;ve watched.</span><span lang="de">Verschwommene Standbilder, zurückgehaltene Folgentitel und verdeckte Inhaltsangaben, bis du gesehen hast.</span></div></li>
+        <li class="reveal" style="--d:2"><svg aria-hidden="true"><use href="#i-play-rect"/></svg><div><b><span lang="en">Where to watch</span><span lang="de">Wo läuft es?</span> <span class="pro">Pro</span></b><span lang="en">Which services carry the show in your countries, season by season. Tap one to open the show there.</span><span lang="de">Welche Dienste die Serie in deinen Ländern haben, Staffel für Staffel. Ein Tipp öffnet die Serie dort.</span></div></li>
+        <li class="reveal" style="--d:3"><svg aria-hidden="true"><use href="#i-sparkles"/></svg><div><b><span lang="en">Review summary</span><span lang="de">Zusammenfassung der Rezensionen</span></b><span lang="en">What people liked and what they didn&rsquo;t, summed up on your device with Apple Intelligence.</span><span lang="de">Was anderen gefiel und was nicht, auf deinem Gerät mit Apple Intelligence zusammengefasst.</span></div></li>
+        </ul>
       </div>
     </div>
   </section>
 
   <!-- ============================================================== -->
-  <!-- Trakt                                                          -->
+  <!-- Apple TV                                                       -->
   <!-- ============================================================== -->
-  <section class="section section-alt" id="trakt" aria-labelledby="trakt-title">
+  <section class="section section-alt" id="apple-tv" aria-labelledby="atv-title">
+    <div class="wrap">
+      <div class="chapter-head reveal">
+        <div>
+          <p class="eyebrow eyebrow-tab"><svg aria-hidden="true"><use href="#i-bag"/></svg><span lang="en">Apple TV purchases</span><span lang="de">Apple TV-Käufe</span> <span class="pro">Pro</span></p>
+          <h2 class="h2" id="atv-title"><span lang="en">Your Apple TV purchases, right on the show.</span><span lang="de">Deine Apple TV-Käufe, direkt bei der Serie.</span></h2>
+        </div>
+        <p class="lead">
+          <span lang="en">Seriel finds the seasons you bought on Apple TV, marks them on each show and continues in the TV app with one tap. Seasons you don&rsquo;t own yet come with their price, and you hear about it when one gets cheaper.</span>
+          <span lang="de">Seriel findet die Staffeln, die du bei Apple TV gekauft hast, zeigt sie bei jeder Serie und macht mit einem Tipp in der TV-App weiter. Staffeln, die dir noch fehlen, stehen mit Preis da, und du erfährst es, wenn eine günstiger wird.</span>
+        </p>
+      </div>
+
+      <div class="panel device-panel reveal-scale">
+        <div class="atv" role="img" data-label-en="Drawn from Seriel’s show page for Modern Family: in your library, seasons 1 to 5 bought and some of season 6, with Continue on Apple TV. Below, Buy on Apple TV lists seasons 6 to 9, with season 8 down from $24.99 to $9.99, and the notification that said so." data-label-de="Nachgebildet nach Seriels Serienseite von Modern Family: in deiner Mediathek die Staffeln 1 bis 5 gekauft und ein Teil von Staffel 6, mit „Auf Apple TV weiterschauen“. Darunter listet „Bei Apple TV kaufen“ die Staffeln 6 bis 9, Staffel 8 für 9,99 € statt 24,99 €, und die Mitteilung dazu." aria-label="Drawn from Seriel’s show page for Modern Family: in your library, seasons 1 to 5 bought and some of season 6, with Continue on Apple TV. Below, Buy on Apple TV lists seasons 6 to 9, with season 8 down from $24.99 to $9.99, and the notification that said so.">
+          <div class="atv-group">
+            <div class="atv-label"><span lang="en">In your library</span><span lang="de">In deiner Mediathek</span></div>
+            <div class="atv-card atv-owned">
+              <div class="atv-chip"><span class="atv-logo"><svg aria-hidden="true"><use href="#i-tv"/></svg>Apple TV</span><small><span lang="en">Bought S1–5</span><span lang="de">Gekauft: S1–5</span></small><small><span lang="en">Some of S6</span><span lang="de">Teilweise: S6</span></small></div>
+              <span class="atv-play"><svg aria-hidden="true"><use href="#i-play-circle"/></svg><span lang="en">Continue on Apple TV</span><span lang="de">Auf Apple TV weiterschauen</span></span>
+            </div>
+          </div>
+          <div class="atv-group">
+            <div class="atv-label"><span lang="en">Buy on Apple TV</span><span lang="de">Bei Apple TV kaufen</span></div>
+            <ul class="atv-card atv-rows">
+              <li><div><span lang="en">Season 6</span><span lang="de">Staffel 6</span><small><span lang="en">10 of 24 bought</span><span lang="de">10 von 24 gekauft</span></small></div><em class="q">HD</em><span class="atv-act"><span lang="en">Complete season</span><span lang="de">Staffel vervollständigen</span></span><svg class="ext" aria-hidden="true"><use href="#i-out"/></svg></li>
+              <li><div><span lang="en">Season 7</span><span lang="de">Staffel 7</span><small><span lang="en">22 episodes</span><span lang="de">22 Folgen</span></small></div><em class="q">HD</em><b><span lang="en">$24.99</span><span lang="de">24,99 €</span></b><svg class="ext" aria-hidden="true"><use href="#i-out"/></svg></li>
+              <li><div><span lang="en">Season 8</span><span lang="de">Staffel 8</span><small><span lang="en">22 episodes</span><span lang="de">22 Folgen</span></small></div><em class="q">HD</em><s><span lang="en">$24.99</span><span lang="de">24,99 €</span></s><b class="drop"><span lang="en">$9.99</span><span lang="de">9,99 €</span></b><svg class="ext" aria-hidden="true"><use href="#i-out"/></svg></li>
+              <li><div><span lang="en">Season 9</span><span lang="de">Staffel 9</span><small><span lang="en">22 episodes</span><span lang="de">22 Folgen</span></small></div><em class="q">HD</em><b><span lang="en">$24.99</span><span lang="de">24,99 €</span></b><svg class="ext" aria-hidden="true"><use href="#i-out"/></svg></li>
+              <li class="atv-more"><span lang="en">Show all 6 seasons</span><span lang="de">Alle 6 Staffeln zeigen</span><svg aria-hidden="true"><use href="#i-updown"/></svg></li>
+            </ul>
+          </div>
+          <div class="atv-note">
+            <img src="/images/app-icon-192.png" alt="" width="38" height="38" loading="lazy" decoding="async">
+            <div><b><span lang="en">Price Drop</span><span lang="de">Jetzt günstiger</span></b><p><span lang="en">Modern Family Season 8 is down to $9.99 on Apple TV, from $24.99</span><span lang="de">Modern Family Staffel 8 kostet bei Apple TV jetzt 9,99 € statt 24,99 €</span></p></div>
+            <time><span lang="en">now</span><span lang="de">jetzt</span></time>
+          </div>
+        </div>
+
+        <div class="device-side">
+          <ul class="facts">
+        <li class="reveal" style="--d:0"><svg aria-hidden="true"><use href="#i-bag"/></svg><div><b><span lang="en">Apple TV purchases</span><span lang="de">Apple TV-Käufe</span> <span class="pro">Pro</span></b><span lang="en">Seriel reads which seasons you bought on this device and marks them on each show. Continue on Apple TV picks up in the TV app where you left off.</span><span lang="de">Seriel liest auf deinem Gerät, welche Staffeln du gekauft hast, und zeigt sie bei jeder Serie. &bdquo;Auf Apple TV weiterschauen&ldquo; macht in der TV-App dort weiter, wo du warst.</span></div></li>
+        <li class="reveal" style="--d:1"><svg aria-hidden="true"><use href="#i-play-rect"/></svg><div><b><span lang="en">What you don&rsquo;t own yet</span><span lang="de">Was dir noch fehlt</span> <span class="pro">Pro</span></b><span lang="en">Every season you haven&rsquo;t bought, with its price and picture quality. A tap opens it in the TV app.</span><span lang="de">Jede Staffel, die du noch nicht hast, mit Preis und Bildqualität. Ein Tipp öffnet sie in der TV-App.</span></div></li>
+        <li class="reveal" style="--d:2"><svg aria-hidden="true"><use href="#i-tag"/></svg><div><b><span lang="en">Price drops on Apple TV</span><span lang="de">Günstiger bei Apple TV</span> <span class="pro">Pro</span></b><span lang="en">When a season gets cheaper, Today shows it with the old price struck through, and an alert tells you.</span><span lang="de">Wird eine Staffel günstiger, zeigt Heute sie mit durchgestrichenem altem Preis, und eine Mitteilung sagt es dir.</span></div></li>
+          </ul>
+          <p class="side-note"><span lang="en">On iPhone and iPad. Your purchases are read on your device; to find seasons and prices, Seriel asks Apple&rsquo;s store about the show by name.</span><span lang="de">Auf iPhone und iPad. Deine Käufe werden auf deinem Gerät gelesen; für Staffeln und Preise fragt Seriel den Store von Apple nach dem Namen der Serie.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="trakt" aria-labelledby="trakt-title">
     <div class="wrap">
       <div class="chapter-head reveal">
         <div>
@@ -533,7 +561,7 @@
             <div class="handle-field" aria-hidden="true"><span>@</span><i>yourname</i><span class="caret"></span></div>
           </div>
           <div class="path-card reveal" style="--d:1">
-            <div class="k">Seriel Pro</div>
+            <div class="k"><span class="pro">Pro</span></div>
             <h3><span lang="en">Two-way sync</span><span lang="de">Synchronisierung in beide Richtungen</span></h3>
             <p><span lang="en">What you watch, rate and write in Seriel reaches Trakt, and what changes on Trakt comes back. Sign out any time and keep your library.</span><span lang="de">Was du in Seriel schaust, bewertest und schreibst, landet auf Trakt, und Änderungen auf Trakt kommen zurück. Abmelden geht jederzeit, deine Bibliothek bleibt.</span></p>
           </div>
@@ -543,7 +571,87 @@
   </section>
 
   <!-- ============================================================== -->
-  <!-- The little things                                               -->
+  <!-- iPad and iPhone Duo                                            -->
+  <!-- ============================================================== -->
+  <section class="section section-alt" id="devices" aria-labelledby="devices-title">
+    <div class="wrap">
+      <div class="chapter-head reveal">
+        <div>
+          <p class="eyebrow eyebrow-tab"><svg aria-hidden="true"><use href="#i-ipad"/></svg><span lang="en">iPad and iPhone Duo</span><span lang="de">iPad und iPhone Duo</span></p>
+          <h2 class="h2" id="devices-title"><span lang="en">Not a stretched iPhone app.</span><span lang="de">Keine aufgezogene iPhone-App.</span></h2>
+        </div>
+        <p class="lead">
+          <span lang="en">On iPad, the tabs move to the top and the artwork gets the room. On iPhone Duo, Seriel fits the cover screen when it&rsquo;s closed and opens into the iPad layouts, lined up with the fold when you hold it like a book.</span>
+          <span lang="de">Auf dem iPad wandern die Tabs nach oben, und das Artwork bekommt Platz. Auf dem iPhone Duo passt Seriel geschlossen aufs Außendisplay und öffnet sich in die iPad-Ansichten, am Falz ausgerichtet, wenn du es wie ein Buch hältst.</span>
+        </p>
+      </div>
+
+      <div class="panel gallery-panel reveal-scale" data-gallery>
+        <div class="seg" role="tablist" data-label-en="Screens" data-label-de="Ansichten" aria-label="Screens">
+          <button type="button" role="tab" aria-selected="true" data-screen="today" data-name-en="Today" data-name-de="Heute"><span lang="en">Today</span><span lang="de">Heute</span></button>
+          <button type="button" role="tab" aria-selected="false" tabindex="-1" data-screen="show" data-name-en="Show page" data-name-de="Serienseite"><span lang="en">Show page</span><span lang="de">Serienseite</span></button>
+          <button type="button" role="tab" aria-selected="false" tabindex="-1" data-screen="schedule" data-name-en="Schedule" data-name-de="Programm"><span lang="en">Schedule</span><span lang="de">Programm</span></button>
+          <button type="button" role="tab" aria-selected="false" tabindex="-1" data-screen="library" data-name-en="Library" data-name-de="Bibliothek"><span lang="en">Library</span><span lang="de">Bibliothek</span></button>
+          <button type="button" role="tab" aria-selected="false" tabindex="-1" data-screen="search" data-name-en="Search" data-name-de="Suche"><span lang="en">Search</span><span lang="de">Suche</span></button>
+          <button type="button" role="tab" aria-selected="false" tabindex="-1" data-screen="profile" data-name-en="Profile" data-name-de="Profil"><span lang="en">Profile</span><span lang="de">Profil</span></button>
+        </div>
+        <div class="tablets">
+          <figure class="tablet">
+            <div class="ipad" role="img" data-device-en="Seriel on a 13-inch iPad" data-device-de="Seriel auf einem 13-Zoll-iPad" data-label-en="Seriel on a 13-inch iPad: Today" data-label-de="Seriel auf einem 13-Zoll-iPad: Heute" aria-label="Seriel on a 13-inch iPad: Today">
+              <div class="ipad-screen">
+                <img class="g-img is-on" data-screen="today" src="/images/screens/ipad-today-1100.webp" srcset="/images/screens/ipad-today-1100.webp 1100w, /images/screens/ipad-today-1800.webp 1800w" sizes="(max-width: 760px) calc(100vw - 2 * var(--gutter)), 640px" width="1100" height="825" alt="" decoding="async" loading="lazy">
+                <img class="g-img" data-screen="show" data-src="/images/screens/ipad-show-1100.webp" data-srcset="/images/screens/ipad-show-1100.webp 1100w, /images/screens/ipad-show-1800.webp 1800w" sizes="(max-width: 760px) calc(100vw - 2 * var(--gutter)), 640px" width="1100" height="825" alt="" decoding="async">
+                <img class="g-img" data-screen="schedule" data-src="/images/screens/ipad-schedule-1100.webp" data-srcset="/images/screens/ipad-schedule-1100.webp 1100w, /images/screens/ipad-schedule-1800.webp 1800w" sizes="(max-width: 760px) calc(100vw - 2 * var(--gutter)), 640px" width="1100" height="825" alt="" decoding="async">
+                <img class="g-img" data-screen="library" data-src="/images/screens/ipad-library-1100.webp" data-srcset="/images/screens/ipad-library-1100.webp 1100w, /images/screens/ipad-library-1800.webp 1800w" sizes="(max-width: 760px) calc(100vw - 2 * var(--gutter)), 640px" width="1100" height="825" alt="" decoding="async">
+                <img class="g-img" data-screen="search" data-src="/images/screens/ipad-search-1100.webp" data-srcset="/images/screens/ipad-search-1100.webp 1100w, /images/screens/ipad-search-1800.webp 1800w" sizes="(max-width: 760px) calc(100vw - 2 * var(--gutter)), 640px" width="1100" height="825" alt="" decoding="async">
+                <img class="g-img" data-screen="profile" data-src="/images/screens/ipad-profile-1100.webp" data-srcset="/images/screens/ipad-profile-1100.webp 1100w, /images/screens/ipad-profile-1800.webp 1800w" sizes="(max-width: 760px) calc(100vw - 2 * var(--gutter)), 640px" width="1100" height="825" alt="" decoding="async">
+              </div>
+            </div>
+            <figcaption><span lang="en">13-inch iPad</span><span lang="de">13-Zoll-iPad</span></figcaption>
+          </figure>
+          <figure class="tablet tablet-mini">
+            <div class="ipad ipad-mini" role="img" data-device-en="Seriel on iPad mini" data-device-de="Seriel auf dem iPad mini" data-label-en="Seriel on iPad mini: Today" data-label-de="Seriel auf dem iPad mini: Heute" aria-label="Seriel on iPad mini: Today">
+              <div class="ipad-screen">
+                <img class="g-img is-on" data-screen="today" src="/images/screens/ipadmini-today-480.webp" srcset="/images/screens/ipadmini-today-480.webp 480w, /images/screens/ipadmini-today-720.webp 720w" sizes="(max-width: 760px) 60vw, 320px" width="480" height="731" alt="" decoding="async" loading="lazy">
+                <img class="g-img" data-screen="show" data-src="/images/screens/ipadmini-show-480.webp" data-srcset="/images/screens/ipadmini-show-480.webp 480w, /images/screens/ipadmini-show-720.webp 720w" sizes="(max-width: 760px) 60vw, 320px" width="480" height="731" alt="" decoding="async">
+                <img class="g-img" data-screen="schedule" data-src="/images/screens/ipadmini-schedule-480.webp" data-srcset="/images/screens/ipadmini-schedule-480.webp 480w, /images/screens/ipadmini-schedule-720.webp 720w" sizes="(max-width: 760px) 60vw, 320px" width="480" height="731" alt="" decoding="async">
+                <img class="g-img" data-screen="library" data-src="/images/screens/ipadmini-library-480.webp" data-srcset="/images/screens/ipadmini-library-480.webp 480w, /images/screens/ipadmini-library-720.webp 720w" sizes="(max-width: 760px) 60vw, 320px" width="480" height="731" alt="" decoding="async">
+                <img class="g-img" data-screen="search" data-src="/images/screens/ipadmini-search-480.webp" data-srcset="/images/screens/ipadmini-search-480.webp 480w, /images/screens/ipadmini-search-720.webp 720w" sizes="(max-width: 760px) 60vw, 320px" width="480" height="731" alt="" decoding="async">
+                <img class="g-img" data-screen="profile" data-src="/images/screens/ipadmini-profile-480.webp" data-srcset="/images/screens/ipadmini-profile-480.webp 480w, /images/screens/ipadmini-profile-720.webp 720w" sizes="(max-width: 760px) 60vw, 320px" width="480" height="731" alt="" decoding="async">
+              </div>
+            </div>
+            <figcaption>iPad mini</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="panel duo-panel reveal-scale">
+        <figure class="duo-fig">
+          <div class="duo duo-closed" role="img" data-label-en="iPhone Duo closed: Seriel’s Today tab on the cover screen, with Severance’s next episode and your next episodes below." data-label-de="iPhone Duo geschlossen: der Tab Heute auf dem Außendisplay, mit der nächsten Folge von Severance und darunter deinen nächsten Folgen." aria-label="iPhone Duo closed: Seriel’s Today tab on the cover screen, with Severance’s next episode and your next episodes below.">
+            <img src="/images/screens/duo-cover-today-480.webp" srcset="/images/screens/duo-cover-today-480.webp 480w, /images/screens/duo-cover-today-720.webp 720w" sizes="(max-width: 760px) 60vw, 280px" width="480" height="698" alt="" decoding="async" loading="lazy">
+            <span class="duo-cam" aria-hidden="true"></span>
+          </div>
+          <figcaption><b><span lang="en">Closed</span><span lang="de">Geschlossen</span></b><span lang="en">Today fits the cover screen.</span><span lang="de">Heute passt aufs Außendisplay.</span></figcaption>
+        </figure>
+        <figure class="duo-fig duo-fig-open">
+          <div class="duo duo-open" role="img" data-label-en="iPhone Duo open: the Slow Horses page in the iPad layout, with the story so far beside the synopsis." data-label-de="iPhone Duo aufgeklappt: die Seite von Slow Horses in der iPad-Ansicht, mit „Was bisher geschah“ neben dem Inhalt." aria-label="iPhone Duo open: the Slow Horses page in the iPad layout, with the story so far beside the synopsis.">
+            <img src="/images/screens/duo-open-show-1000.webp" srcset="/images/screens/duo-open-show-1000.webp 1000w, /images/screens/duo-open-show-1600.webp 1600w" sizes="(max-width: 760px) calc(100vw - 2 * var(--gutter)), 600px" width="1000" height="703" alt="" decoding="async" loading="lazy">
+          </div>
+          <figcaption><b><span lang="en">Open</span><span lang="de">Aufgeklappt</span></b><span lang="en">The iPad layouts, on the inner screen.</span><span lang="de">Die iPad-Ansichten auf dem inneren Display.</span></figcaption>
+        </figure>
+      </div>
+
+      <ul class="ios-list platform-list reveal">
+        <li><svg aria-hidden="true"><use href="#i-moon"/></svg><span lang="en">Light, dark or automatic</span><span lang="de">Hell, dunkel oder automatisch</span></li>
+        <li><svg aria-hidden="true"><use href="#i-textsize"/></svg>Dynamic Type</li>
+        <li><svg aria-hidden="true"><use href="#i-access"/></svg>VoiceOver</li>
+        <li><svg aria-hidden="true"><use href="#i-globe"/></svg><span lang="en">English and German</span><span lang="de">Deutsch und Englisch</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============================================================== -->
+  <!-- The little things                                              -->
   <!-- ============================================================== -->
   <section class="section" id="more" aria-labelledby="more-title">
     <div class="wrap">
@@ -554,85 +662,19 @@
 
       <div class="bento">
         <article class="tilebox wide reveal" style="--d:0">
-          <h3><span lang="en">Hall of Fame</span><span lang="de">Hall of Fame</span></h3>
-          <p><span lang="en">Every show you rate four and a half stars or higher hangs on the wall, framed, next to your review.</span><span lang="de">Jede Serie, die du mit viereinhalb Sternen oder mehr bewertest, hängt gerahmt an der Wand, neben deiner Rezension.</span></p>
-          <div class="vis" aria-hidden="true">
-            <div class="frames">
-              <div class="frame"><div class="poster"><img class="art" src="/images/shots/poster-breaking-bad-240.webp" width="240" height="360" alt="" loading="lazy" decoding="async"></div></div>
-              <div class="frame"><div class="poster"><img class="art" src="/images/shots/poster-andor-240.webp" width="240" height="360" alt="" loading="lazy" decoding="async"></div></div>
-              <div class="frame"><div class="poster"><img class="art" src="/images/shots/poster-the-office-240.webp" width="240" height="360" alt="" loading="lazy" decoding="async"></div></div>
-            </div>
-            <p class="wall-text"><b>Star Wars: Andor</b> · Finished May 2025</p>
-          </div>
-        </article>
-
-        <article class="tilebox wide reveal" style="--d:1">
-          <h3><span lang="en">Set reality apart</span><span lang="de">Reality für sich</span> <span class="pro-tag">PRO</span></h3>
+          <h3><span lang="en">Set reality apart</span><span lang="de">Reality für sich</span> <span class="pro">Pro</span></h3>
           <p><span lang="en">Give reality TV its own section, out of Today, Schedule and Library, and still never miss an episode.</span><span lang="de">Gib Reality-TV einen eigenen Bereich, getrennt von Heute, Programm und Bibliothek, ohne eine Folge zu verpassen.</span></p>
           <div class="vis" aria-hidden="true">
             <div class="reality-card">
               <img class="art" src="/images/shots/backdrop-the-traitors-780.webp" width="780" height="439" alt="" loading="lazy" decoding="async">
               <small>Reality</small>
               <b>The Traitors</b>
-              <span>New episodes on Peacock, kept out of your main feed</span>
+              <span><span lang="en">New episodes on Peacock, kept out of your main feed</span><span lang="de">Neue Folgen bei Peacock, getrennt von Heute</span></span>
             </div>
           </div>
         </article>
 
-        <article class="tilebox reveal" style="--d:0">
-          <h3><span lang="en">Where to watch</span><span lang="de">Wo läuft es?</span> <span class="pro-tag">PRO</span></h3>
-          <p><span lang="en">See which streaming services carry a show in your country, with yours first.</span><span lang="de">Sieh, bei welchen Streamingdiensten eine Serie in deinem Land läuft, deine zuerst.</span></p>
-          <div class="vis" aria-hidden="true">
-            <div class="services">
-              <div class="svc" style="background:#0B6F69">L+</div>
-              <div class="svc" style="background:#5B4BD6">H</div>
-              <div class="svc" style="background:#C2552E">A</div>
-              <div class="svc dim" style="background:#2E3A55">O</div>
-            </div>
-            <p class="svc-caption"><span lang="en">Availability data provided by JustWatch.</span><span lang="de">Verfügbarkeitsdaten von JustWatch.</span></p>
-          </div>
-        </article>
-
-        <article class="tilebox reveal" style="--d:1">
-          <h3><span lang="en">On this day</span><span lang="de">An diesem Tag</span></h3>
-          <p><span lang="en">A quiet reminder of what you finished, years ago today.</span><span lang="de">Eine leise Erinnerung daran, was du heute vor Jahren beendet hast.</span></p>
-          <div class="vis" aria-hidden="true">
-            <div class="memory">
-              <img class="art mem-wash" src="/images/shots/poster-squid-game-240.webp" width="240" height="360" alt="" loading="lazy" decoding="async">
-              <div class="mem-head">On this day · one year ago</div>
-              <div class="mem-foot">
-                <div class="poster"><img class="art" src="/images/shots/poster-squid-game-240.webp" width="240" height="360" alt="" loading="lazy" decoding="async"></div>
-                <div><small>You finished</small><b>Squid Game</b><span>22 episodes · 4&#9733;</span></div>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <article class="tilebox reveal" style="--d:2">
-          <h3><span lang="en">Rewatches, with dates</span><span lang="de">Nochmal schauen, mit Datum</span> <span class="pro-tag">PRO</span></h3>
-          <p><span lang="en">Start a rewatch and every episode keeps each time you saw it.</span><span lang="de">Starte ein erneutes Anschauen, und jede Folge behält jedes Mal, an dem du sie gesehen hast.</span></p>
-          <div class="vis" aria-hidden="true">
-            <ul class="plays">
-              <li>The Office S01E01 <span>4 Jan 2019</span></li>
-              <li>The Office S01E02 <span>5 Jan 2019</span></li>
-              <li><span class="rw">Rewatch</span> The Office S01E01 <span>Today</span></li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="tilebox reveal" style="--d:0">
-          <h3><span lang="en">Your record</span><span lang="de">Deine Bilanz</span></h3>
-          <p><span lang="en">Episodes watched, shows caught up, your average rating. Your TV life, in numbers.</span><span lang="de">Gesehene Folgen, aufgeholte Serien, deine Durchschnittsbewertung. Dein Serienleben in Zahlen.</span></p>
-          <div class="vis" aria-hidden="true">
-            <div class="record">
-              <div><b>963</b><span>episodes</span></div>
-              <div><b>15</b><span>caught up</span></div>
-              <div><b>4.3</b><span>your average</span></div>
-            </div>
-          </div>
-        </article>
-
-        <article class="tilebox reveal" style="--d:1">
+        <article class="tilebox wide reveal" style="--d:1">
           <h3><span lang="en">Swipe through what&rsquo;s trending</span><span lang="de">Durch die Trends wischen</span></h3>
           <p><span lang="en">Channel shows you one trending show at a time, full screen.</span><span lang="de">Channel zeigt dir eine angesagte Serie nach der anderen, im Vollbild.</span></p>
           <div class="vis" aria-hidden="true">
@@ -641,30 +683,34 @@
               <div class="poster"><img class="art" src="/images/shots/poster-abbott-elementary-240.webp" width="240" height="360" alt="" loading="lazy" decoding="async"></div>
               <div class="poster"><img class="art" src="/images/shots/poster-scrubs-240.webp" width="240" height="360" alt="" loading="lazy" decoding="async"></div>
             </div>
-            <p class="channel-cap">Trending · 5 of 20</p>
+            <p class="channel-cap"><span lang="en">Trending · 5 of 20</span><span lang="de">Angesagt · 5 von 20</span></p>
           </div>
         </article>
 
-        <article class="tilebox reveal" style="--d:2">
-          <h3><span lang="en">Made for iOS</span><span lang="de">Gemacht für iOS</span></h3>
-          <p><span lang="en">Native, fast and comfortable to read, the way an iPhone app should feel.</span><span lang="de">Nativ, schnell und angenehm zu lesen, so wie sich eine iPhone-App anfühlen sollte.</span></p>
-          <div class="vis">
-            <ul class="ios-list">
-              <li><svg aria-hidden="true"><use href="#i-moon"/></svg><span lang="en">Dark Mode</span><span lang="de">Dunkelmodus</span></li>
-              <li><svg aria-hidden="true"><use href="#i-textsize"/></svg>Dynamic Type</li>
-              <li><svg aria-hidden="true"><use href="#i-access"/></svg>VoiceOver</li>
-              <li><svg aria-hidden="true"><use href="#i-ipad"/></svg>iPad</li>
-            </ul>
+        <article class="tilebox wide compact reveal" style="--d:0">
+          <h3><span lang="en">Your record</span><span lang="de">Deine Bilanz</span></h3>
+          <p><span lang="en">Episodes watched, shows caught up, your average rating. Your TV life, in numbers.</span><span lang="de">Gesehene Folgen, aufgeholte Serien, deine Durchschnittsbewertung. Dein Serienleben in Zahlen.</span></p>
+          <div class="vis" aria-hidden="true">
+            <div class="record">
+              <div><b>973</b><span><span lang="en">episodes</span><span lang="de">Folgen</span></span></div>
+              <div><b>17</b><span><span lang="en">caught up</span><span lang="de">aufgeholt</span></span></div>
+              <div><b><span lang="en">4.3</span><span lang="de">4,3</span></b><span><span lang="en">average</span><span lang="de">im Schnitt</span></span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="tilebox wide compact reveal" style="--d:1">
+          <h3><span lang="en">Export your library</span><span lang="de">Bibliothek exportieren</span></h3>
+          <p><span lang="en">Every show, what you watched and when, and your ratings and reviews, in one JSON file. Keep it in Files or iCloud Drive, and it&rsquo;s yours whatever happens to your iPhone.</span><span lang="de">Jede Serie, was du wann geschaut hast, deine Bewertungen und Rezensionen, in einer JSON-Datei. Leg sie in Dateien oder iCloud Drive ab, dann bleibt sie dir, egal was mit deinem iPhone passiert.</span></p>
+          <div class="vis" aria-hidden="true">
+            <div class="file-card">
+              <span class="file-icon">{ }</span>
+              <div><b><span lang="en">Seriel library <span data-date="iso">2026-12-07</span>.json</span><span lang="de">Seriel-Bibliothek <span data-date="iso">2026-12-07</span>.json</span></b><span><span lang="en">Shows · Watch dates · Ratings · Reviews</span><span lang="de">Serien · Sehdaten · Bewertungen · Rezensionen</span></span></div>
+              <svg aria-hidden="true"><use href="#i-share"/></svg>
+            </div>
           </div>
         </article>
       </div>
-
-      <figure class="ipad-figure reveal-scale">
-        <div class="ipad" role="img" data-label-en="Seriel on iPad: the sidebar on the left, Severance’s next episode across the top, then your next episodes, what airs soon and upcoming premieres." data-label-de="Seriel auf dem iPad: links die Seitenleiste, oben die nächste Folge von Severance, darunter deine nächsten Folgen, was bald läuft und kommende Premieren." aria-label="Seriel on iPad: the sidebar on the left, Severance’s next episode across the top, then your next episodes, what airs soon and upcoming premieres.">
-          <img src="/images/shots/ipad-today-1100.webp" srcset="/images/shots/ipad-today-1100.webp 1100w, /images/shots/ipad-today-1800.webp 1800w" sizes="(max-width: 1000px) calc(100vw - 2 * var(--gutter)), 920px" width="1100" height="825" alt="" loading="lazy" decoding="async">
-        </div>
-        <figcaption><span lang="en">On iPad, Seriel spreads out: a sidebar for the tabs, and room for the artwork.</span><span lang="de">Auf dem iPad hat Seriel Platz: eine Seitenleiste für die Tabs und Raum für das Artwork.</span></figcaption>
-      </figure>
     </div>
   </section>
 
@@ -704,10 +750,14 @@
             <li><svg aria-hidden="true"><use href="#i-infinity"/></svg><div><b><span lang="en">Unlimited shows in live sync</span><span lang="de">Unbegrenzt viele aktive Serien</span></b><span lang="en">Your whole library stays current. Nothing paused.</span><span lang="de">Deine ganze Bibliothek bleibt aktuell. Nichts pausiert.</span></div></li>
             <li><svg aria-hidden="true"><use href="#i-sync"/></svg><div><b><span lang="en">Two-way Trakt sync</span><span lang="de">Trakt-Sync in beide Richtungen</span></b><span lang="en">Your history, ratings and reviews stay in step with every app you use.</span><span lang="de">Verlauf, Bewertungen und Rezensionen bleiben mit all deinen Apps im Gleichschritt.</span></div></li>
             <li><svg aria-hidden="true"><use href="#i-bell"/></svg><div><b><span lang="en">Alerts for every show</span><span lang="de">Mitteilungen für jede Serie</span></b><span lang="en">For your entire library, not just ten shows.</span><span lang="de">Für deine ganze Bibliothek, nicht nur zehn Serien.</span></div></li>
-            <li><svg aria-hidden="true"><use href="#i-play-rect"/></svg><div><b><span lang="en">Where to watch</span><span lang="de">Wo läuft es?</span></b><span lang="en">Streaming availability on every show, for your country.</span><span lang="de">Streaming-Verfügbarkeit bei jeder Serie, für dein Land.</span></div></li>
+            <li><svg aria-hidden="true"><use href="#i-play-rect"/></svg><div><b><span lang="en">Where to watch</span><span lang="de">Wo läuft es?</span></b><span lang="en">Streaming availability on every show, for your countries.</span><span lang="de">Streaming-Verfügbarkeit bei jeder Serie, für deine Länder.</span></div></li>
+            <li><svg aria-hidden="true"><use href="#i-book"/></svg><div><b><span lang="en">Catch up after a break</span><span lang="de">Rückblick nach einer Pause</span></b><span lang="en">Back after weeks away? The story so far, written on your device with Apple Intelligence.</span><span lang="de">Nach Wochen zurück? Was bisher geschah, geschrieben auf deinem Gerät mit Apple Intelligence.</span></div></li>
+            <li><svg aria-hidden="true"><use href="#i-bag"/></svg><div><b><span lang="en">Apple TV purchases</span><span lang="de">Apple TV-Käufe</span></b><span lang="en">The seasons you bought, marked on each show and continued in the TV app.</span><span lang="de">Deine gekauften Staffeln, bei jeder Serie markiert und in der TV-App fortgesetzt.</span></div></li>
+            <li><svg aria-hidden="true"><use href="#i-tag"/></svg><div><b><span lang="en">Price drops on Apple TV</span><span lang="de">Günstiger bei Apple TV</span></b><span lang="en">When a season of one of your shows gets cheaper on Apple TV.</span><span lang="de">Wenn eine Staffel einer deiner Serien bei Apple TV günstiger wird.</span></div></li>
             <li><svg aria-hidden="true"><use href="#i-eye-slash"/></svg><div><b><span lang="en">Hide spoilers</span><span lang="de">Spoiler ausblenden</span></b><span lang="en">Blurred stills, held-back titles and covered synopses until you&rsquo;ve watched.</span><span lang="de">Verschwommene Standbilder, zurückgehaltene Titel und verdeckte Inhalte, bis du geschaut hast.</span></div></li>
             <li><svg aria-hidden="true"><use href="#i-mask"/></svg><div><b><span lang="en">Set reality apart</span><span lang="de">Reality für sich</span></b><span lang="en">Reality TV in a section of its own.</span><span lang="de">Reality-TV in einem eigenen Bereich.</span></div></li>
             <li><svg aria-hidden="true"><use href="#i-renew"/></svg><div><b><span lang="en">Log rewatches</span><span lang="de">Nochmal schauen</span></b><span lang="en">Watch a finished show again and log every episode, each with its own date.</span><span lang="de">Schau eine beendete Serie nochmal und trag jede Folge mit eigenem Datum ein.</span></div></li>
+            <li><svg aria-hidden="true"><use href="#i-calendar-clock"/></svg><div><b><span lang="en">Look back five years</span><span lang="de">Fünf Jahre zurückblicken</span></b><span lang="en">This week in each of the last five years, not just last year.</span><span lang="de">Diese Woche in jedem der letzten fünf Jahre, nicht nur im letzten.</span></div></li>
           </ul>
           <p class="plan-billing">
             <span lang="en"><b>Monthly, yearly or once, with no subscription.</b> Family Sharing included. You&rsquo;ll see the price for your country in the App Store before you buy, and you can cancel a subscription any time in your Apple account.</span>
@@ -878,6 +928,6 @@
   </div>
 </footer>
 
-<script src="/js/site.js?v=20261117"></script>
+<script src="/js/site.js?v=20261207"></script>
 </body>
 </html>

@@ -128,9 +128,6 @@
       var text = d.toLocaleDateString(locale, { weekday: 'long', day: 'numeric', month: 'long' });
       return lang === 'en' ? text.replace(',', '') : text;
     };
-    document.querySelectorAll('[data-date="app-long"], [data-date="lock"]').forEach(function (el) {
-      el.textContent = longDate(now);
-    });
     document.querySelectorAll('[data-week]').forEach(function (week) {
       week.querySelectorAll('[data-day]').forEach(function (cell, i) {
         var d = dayAfter(i);
@@ -157,6 +154,10 @@
     });
     document.querySelectorAll('[data-date="year"]').forEach(function (el) {
       el.textContent = String(now.getFullYear());
+    });
+    document.querySelectorAll('[data-date="iso"]').forEach(function (el) {
+      var pad = function (n) { return (n < 10 ? '0' : '') + n; };
+      el.textContent = now.getFullYear() + '-' + pad(now.getMonth() + 1) + '-' + pad(now.getDate());
     });
   }
 
@@ -320,6 +321,68 @@
       });
       screen.classList.toggle('is-b', tab.getAttribute('data-shelf-tab') === 'b');
     }
+  }
+
+  // ---------- Devices: one tab bar for both iPads ---------------------
+  //
+  // The first screen loads with the page; the rest load once the gallery
+  // is near the viewport, so a tap never waits on the network. Each
+  // frame's label names the screen it shows.
+
+  function bindGallery() {
+    document.querySelectorAll('[data-gallery]').forEach(function (gallery) {
+      var tabs = Array.prototype.slice.call(gallery.querySelectorAll('[role="tab"]'));
+      var frames = gallery.querySelectorAll('[data-device-en]');
+      var hydrated = false;
+      function hydrate() {
+        if (hydrated) return;
+        hydrated = true;
+        gallery.querySelectorAll('img[data-src]').forEach(function (img) {
+          img.setAttribute('srcset', img.getAttribute('data-srcset'));
+          img.setAttribute('src', img.getAttribute('data-src'));
+          img.removeAttribute('data-srcset');
+          img.removeAttribute('data-src');
+        });
+      }
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entries) {
+          if (!entries.some(function (e) { return e.isIntersecting; })) return;
+          hydrate();
+          io.disconnect();
+        }, { rootMargin: '300px 0px' });
+        io.observe(gallery);
+      } else {
+        hydrate();
+      }
+      function select(tab) {
+        hydrate();
+        var key = tab.getAttribute('data-screen');
+        tabs.forEach(function (t) {
+          var on = t === tab;
+          t.setAttribute('aria-selected', String(on));
+          t.tabIndex = on ? 0 : -1;
+        });
+        gallery.querySelectorAll('.g-img').forEach(function (img) {
+          img.classList.toggle('is-on', img.getAttribute('data-screen') === key);
+        });
+        frames.forEach(function (frame) {
+          ['en', 'de'].forEach(function (l) {
+            frame.setAttribute('data-label-' + l, frame.getAttribute('data-device-' + l) + ': ' + tab.getAttribute('data-name-' + l));
+          });
+          frame.setAttribute('aria-label', frame.getAttribute('data-label-' + currentLang()));
+        });
+      }
+      tabs.forEach(function (tab, i) {
+        tab.addEventListener('click', function () { select(tab); });
+        tab.addEventListener('keydown', function (e) {
+          if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+          e.preventDefault();
+          var next = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+          next.focus();
+          select(next);
+        });
+      });
+    });
   }
 
   // ---------- Demo: Trakt sync, Seriel's or Trakt's -------------------
@@ -499,6 +562,7 @@
     bindStage();
     bindToday();
     bindShelves();
+    bindGallery();
     bindMerge();
     bindHelpSearch();
     bindToc();
