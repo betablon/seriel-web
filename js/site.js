@@ -4,8 +4,7 @@
 //   Language     EN / DE in one page; the root's data-lang picks one.
 //                The first choice is made pre-paint in each page's <head>.
 //   Theme        Light / dark switch; saved choice overrides the system.
-//   Store link   Set APP_STORE_URL once Seriel is live and every
-//                "Coming soon" badge becomes a link to the App Store.
+//   Store links  Point the App Store links at the visitor's own country.
 //   Navigation   Mobile sheet, hairline once the page scrolls.
 //   Reveal       Sections fade up as they enter the viewport.
 //   Demos        The home page's iPhones: Today's check and rating and
@@ -21,11 +20,6 @@
 
 (function () {
   'use strict';
-
-  var APP_STORE_URL = null; // e.g. 'https://apps.apple.com/app/id6760855284'
-  // At launch, also swap the big buttons for Apple's official "Download on the
-  // App Store" badge (self-hosted under /images/, unaltered), per Apple's
-  // App Store marketing guidelines.
 
   var root = document.documentElement;
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -164,18 +158,31 @@
     });
   }
 
-  // ---------- App Store link -----------------------------------------
+  // ---------- App Store links: the visitor's own storefront ----------
+  // The pages link to the US store, because apps.apple.com sends links
+  // without a country there. Name the visitor's country instead, taken from
+  // the first browser language that names one, else from a bare language
+  // that mostly means one country. (On iPhone the App Store app opens its
+  // own storefront either way; this is for computers. The QR code has no
+  // country for the same reason.)
+
+  var BARE_LANGUAGE = { de: 'DE', fr: 'FR', it: 'IT', es: 'ES', nl: 'NL', fi: 'FI', el: 'GR', ja: 'JP' };
+
+  function visitorRegion() {
+    var langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
+    for (var i = 0; i < langs.length; i++) {
+      var r = langs[i].split('-')[1];
+      if (r && /^[a-z]{2}$/i.test(r)) return r.toLowerCase();
+    }
+    var bare = BARE_LANGUAGE[langs[0].split('-')[0].toLowerCase()];
+    return bare ? bare.toLowerCase() : null;
+  }
 
   function bindStore() {
-    if (!APP_STORE_URL) return;
-    document.querySelectorAll('[data-store]').forEach(function (badge) {
-      var link = document.createElement('a');
-      link.className = badge.className;
-      link.href = APP_STORE_URL;
-      link.innerHTML = badge.innerHTML;
-      link.querySelectorAll('[data-store-soon]').forEach(function (n) { n.remove(); });
-      link.querySelectorAll('[data-store-live]').forEach(function (n) { n.hidden = false; });
-      badge.replaceWith(link);
+    var region = visitorRegion();
+    if (!region || region === 'us') return;
+    document.querySelectorAll('a[href^="https://apps.apple.com/us/app/"]').forEach(function (a) {
+      a.href = a.href.replace('/us/app/', '/' + region + '/app/');
     });
   }
 

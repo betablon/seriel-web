@@ -464,10 +464,10 @@ ul, ol { margin: 0; padding: 0; }
 .btn-ink:hover { box-shadow: var(--shadow-md); }
 .btn-small { min-height: 32px; padding: 0 14px; font-size: 13px; }
 
-/* "Coming soon" button; site.js turns it into a store link once there is one.
-   Deliberately one line of text, not a look-alike of Apple's two-line badge:
-   at launch, use Apple's official badge artwork instead (App Store marketing
-   guidelines allow no home-made badges). */
+/* The nav's small "Download" pill. Deliberately one line of text, not a
+   look-alike of Apple's two-line badge: the big calls to action use Apple's
+   official badge artwork (.appstore-badge), because the App Store marketing
+   guidelines allow no home-made badges. */
 .store {
   display: inline-flex;
   align-items: center;
@@ -489,6 +489,20 @@ a.store:active { transform: scale(.97); }
 .store-small { min-height: 34px; padding: 0 14px; gap: 6px; }
 .store-small b { font-size: 13px; }
 .store-small svg { width: 15px; height: 15px; }
+
+/* Apple's "Download on the App Store" badge, self-hosted and unaltered (EN/DE). */
+.appstore-badge { display: inline-block; line-height: 0; border-radius: 10px; transition: opacity .2s, transform .4s var(--ease); }
+.appstore-badge img { height: 52px; width: auto; }
+.appstore-badge:hover { opacity: .85; }
+.appstore-badge:active { transform: scale(.97); }
+
+/* QR code to the App Store, only where a phone isn't the device in hand:
+   a fine pointer that hovers, on a wide screen. White tile in both themes. */
+.qr { display: none; }
+@media (hover: hover) and (pointer: fine) and (min-width: 1041px) {
+  .qr { display: flex; align-items: center; gap: 10px; font-size: 12px; line-height: 1.35; color: var(--ink-3); text-align: left; }
+  .qr img { width: 52px; height: 52px; padding: 4px; background: #fff; border-radius: 8px; box-shadow: 0 0 0 1px var(--hair-2); }
+}
 
 .text-link {
   display: inline-flex;
@@ -1802,7 +1816,7 @@ a.store:active { transform: scale(.97); }
    --------------------------------------------------------------------- */
 
 .closer { text-align: center; }
-.closer img {
+.closer .wrap > img {
   width: 96px; height: 96px;
   margin: 0 auto;
   border-radius: 22px;
