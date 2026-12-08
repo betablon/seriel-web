@@ -1833,6 +1833,7 @@ a.store:active { transform: scale(.97); }
 }
 .maker-mark {
   width: clamp(88px, 11vw, 132px);
+  height: auto;
   aspect-ratio: 1;
   border-radius: 28%;
   box-shadow: 0 0 0 .5px var(--hair-2), var(--shadow-md);
