@@ -560,6 +560,94 @@
     if (el && el.tagName === 'DETAILS') el.open = true;
   }
 
+  // ---------- Press: copy buttons -----------------------------------
+  // Copies the paragraph in the language on screen, then says so on the
+  // button for a moment.
+
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function (resolve, reject) {
+      var area = document.createElement('textarea');
+      area.value = text;
+      area.setAttribute('readonly', '');
+      area.style.position = 'fixed';
+      area.style.opacity = '0';
+      document.body.appendChild(area);
+      area.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      document.body.removeChild(area);
+      if (ok) { resolve(); } else { reject(new Error('copy failed')); }
+    });
+  }
+
+  function bindCopy() {
+    document.querySelectorAll('.copy-btn').forEach(function (btn) {
+      var block = btn.closest('.copy-block');
+      if (!block) return;
+      var timer = null;
+      btn.addEventListener('click', function () {
+        var lang = currentLang();
+        var para = block.querySelector('.copy-text[lang="' + lang + '"]') || block.querySelector('.copy-text');
+        if (!para) return;
+        var text = para.textContent.replace(/\s+/g, ' ').trim();
+        copyText(text).then(function () {
+          var label = btn.querySelector('[lang="' + lang + '"]');
+          if (!label) return;
+          if (!btn.hasAttribute('data-original-' + lang)) {
+            btn.setAttribute('data-original-' + lang, label.textContent);
+          }
+          label.textContent = btn.getAttribute('data-copied-' + lang) || label.textContent;
+          btn.classList.add('is-done');
+          clearTimeout(timer);
+          timer = setTimeout(function () {
+            label.textContent = btn.getAttribute('data-original-' + lang);
+            btn.classList.remove('is-done');
+          }, 1800);
+        }, function () {
+          // Leave the text selected so it can be copied by hand.
+          var range = document.createRange();
+          range.selectNodeContents(para);
+          var sel = window.getSelection();
+          sel.removeAllRanges();
+          sel.addRange(range);
+        });
+      });
+    });
+  }
+
+  // ---------- Press: video plays while on screen --------------------
+
+  function bindAutoplay() {
+    var videos = document.querySelectorAll('video[data-autoplay]');
+    if (!videos.length || reduceMotion || !('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        var v = entry.target;
+        if (entry.isIntersecting) {
+          if (v.paused && !v.dataset.userPaused) {
+            var p = v.play();
+            if (p && p.catch) p.catch(function () {});
+          }
+        } else if (!v.paused) {
+          v.dataset.autoPaused = '1';
+          v.pause();
+        }
+      });
+    }, { threshold: 0.5 });
+    videos.forEach(function (v) {
+      // Respect a pause the visitor makes with the controls.
+      v.addEventListener('pause', function () {
+        if (v.dataset.autoPaused) { delete v.dataset.autoPaused; return; }
+        if (!document.hidden) v.dataset.userPaused = '1';
+      });
+      v.addEventListener('play', function () { delete v.dataset.userPaused; });
+      io.observe(v);
+    });
+  }
+
   // ---------- Boot ---------------------------------------------------
 
   function init() {
@@ -576,6 +664,8 @@
     bindMerge();
     bindHelpSearch();
     bindToc();
+    bindCopy();
+    bindAutoplay();
     openFromHash();
     window.addEventListener('hashchange', openFromHash);
   }

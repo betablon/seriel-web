@@ -1305,11 +1305,69 @@ a.store:active { transform: scale(.97); }
 .reality-card b { font-size: 21px; font-weight: 700; letter-spacing: -0.02em; }
 .reality-card > span { font-size: 13.5px; opacity: .8; }
 
-/* Record tile */
-.record { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
-.record div { padding: 14px 12px; border-radius: 14px; background: var(--lift); box-shadow: 0 0 0 .5px var(--hair); }
-.record b { display: block; font-family: var(--font-display); font-size: clamp(24px, 2.4vw, 30px); font-weight: 700; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
-.record div > span { font-size: 13px; color: var(--ink-3); }
+/* Record tile: Profile's record card in the app, two tiers split by
+   hairlines, then the taste bars. The bars grow in as the tile reveals. */
+.record-card {
+  border-radius: 16px;
+  background: var(--lift);
+  box-shadow: 0 0 0 .5px var(--hair), var(--shadow-sm);
+  overflow: hidden;
+}
+.record-row { display: grid; grid-template-columns: repeat(3, 1fr); text-align: center; }
+.record-row + .record-row { border-top: 1px solid var(--hair); }
+.record-row > div { position: relative; padding: 18px 6px 15px; min-width: 0; }
+.record-row > div + div::before {
+  content: "";
+  position: absolute;
+  left: 0; top: 50%;
+  width: 1px; height: 36px;
+  transform: translateY(-50%);
+  background: var(--hair);
+}
+.record-row b {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 4px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+.record-top b { font-size: clamp(26px, 2.5vw, 32px); }
+.record-sub > div { padding: 13px 6px 12px; }
+.record-sub b { font-size: 21px; }
+.record-sub b svg { width: 15px; height: 15px; fill: currentColor; align-self: center; }
+.record-row > div > span { display: block; margin-top: 3px; font-size: 12.5px; line-height: 1.3; color: var(--ink-3); text-wrap: balance; }
+@media (max-width: 480px) {
+  .record-row > div { padding-left: 3px; padding-right: 3px; }
+  .record-row > div > span { font-size: 12px; }
+}
+
+.record-taste { border-top: 1px solid var(--hair); padding: 15px 18px 17px; text-align: left; }
+.record-taste p { margin-bottom: 10px; font-size: 15.5px; font-weight: 600; letter-spacing: -0.01em; }
+.taste-bar { display: grid; grid-template-columns: 66px 1fr 32px; align-items: center; gap: 12px; font-size: 13px; }
+.taste-bar + .taste-bar { margin-top: 6px; }
+.taste-bar i { position: relative; height: 7px; border-radius: 99px; background: var(--paper-2); overflow: hidden; }
+.taste-bar i::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: var(--ink);
+  opacity: .78;
+  transform: scaleX(var(--w));
+  transform-origin: left center;
+}
+.taste-bar em { font-style: normal; text-align: right; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.js .reveal .taste-bar i::after { transform: scaleX(0); transition: transform 1s var(--ease) .3s; }
+.js .reveal.is-visible .taste-bar i::after { transform: scaleX(var(--w)); }
+.js .reveal.is-visible .taste-bar + .taste-bar i::after { transition-delay: .4s; }
+.js .reveal.is-visible .taste-bar + .taste-bar + .taste-bar i::after { transition-delay: .5s; }
+@media (prefers-reduced-motion: reduce) {
+  .js .reveal .taste-bar i::after { transition: none; }
+}
 
 /* Channel tile */
 .channel { position: relative; height: 210px; }
@@ -1635,6 +1693,25 @@ a.store:active { transform: scale(.97); }
 @media (max-width: 860px) { .platform-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
 /* ---------- Export tile: the file, as the share sheet gets it ---------- */
+
+/* The export, opened behind its file card: fades out under the card. */
+.json-peek {
+  margin: 0 0 -30px;
+  padding: 16px 18px 40px;
+  border-radius: 14px 14px 0 0;
+  background: var(--paper-2);
+  color: var(--ink-4);
+  font: 500 12.5px/1.7 ui-monospace, SFMono-Regular, Menlo, monospace;
+  white-space: pre;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(#000 45%, transparent);
+  mask-image: linear-gradient(#000 45%, transparent);
+}
+@media (max-width: 480px) { .json-peek { font-size: 10.5px; padding-left: 14px; padding-right: 10px; } }
+.json-peek i { font-style: normal; color: var(--ink-2); }
+.json-peek s { text-decoration: none; color: var(--tide); }
+.json-peek b { font-weight: 500; color: var(--ink); }
+.file-card { position: relative; }
 
 .file-card {
   display: grid;
@@ -2050,6 +2127,107 @@ a.store:active { transform: scale(.97); }
 .contact-card h2 { font-size: clamp(26px, 2.8vw, 34px); font-weight: 700; letter-spacing: -0.03em; }
 .contact-card p { margin-top: 8px; color: var(--ink-2); max-width: 36em; }
 @media (max-width: 700px) { .contact-card { grid-template-columns: 1fr; } }
+
+/* ---------------------------------------------------------------------
+   Press kit
+   --------------------------------------------------------------------- */
+
+.press-actions { margin-top: 30px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 26px; }
+.press-actions .btn svg { width: 19px; height: 19px; margin-left: -4px; }
+.press { min-width: 0; }
+.press-intro { margin-top: 10px; color: var(--ink-3); font-size: 16px; }
+.press-prose { margin-top: 16px; max-width: 42em; font-size: 17px; line-height: 1.6; color: var(--ink-2); }
+.press-prose ul { display: grid; gap: 10px; padding-left: 1.15em; }
+.press-prose li::marker { color: var(--ink-4); }
+
+/* The facts: one card, label beside value, hairlines between. */
+.press-facts { margin-top: 20px; padding: 4px 24px; border-radius: var(--radius-lg); background: var(--paper-1); }
+.press-facts > div { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 4px 24px; padding: 13px 0; }
+.press-facts > div + div { border-top: 1px solid var(--hair); }
+.press-facts dt { font-size: 15px; color: var(--ink-3); }
+.press-facts dd { margin: 0; font-size: 15.5px; line-height: 1.5; color: var(--ink); }
+.fact-note { color: var(--ink-3); }
+@media (max-width: 600px) {
+  .press-facts { padding: 4px 18px; }
+  .press-facts > div { grid-template-columns: 1fr; }
+}
+
+.press-points { margin-top: 20px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.press-points article { padding: 22px 22px 24px; border-radius: var(--radius-lg); background: var(--paper-1); }
+.press-points h3 { font-size: 18px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.3; }
+.press-points h3 .pro { vertical-align: 2px; }
+.press-points p { margin-top: 6px; font-size: 15.5px; line-height: 1.5; color: var(--ink-2); }
+@media (max-width: 700px) { .press-points { grid-template-columns: 1fr; } }
+
+/* Copy to paste. */
+.copy-block { margin-top: 14px; padding: 16px 22px 22px; border-radius: var(--radius-lg); background: var(--paper-1); }
+.copy-head { display: flex; align-items: center; gap: 10px; }
+.copy-head b { font-size: 15px; font-weight: 600; }
+.copy-head small { font-size: 13px; color: var(--ink-3); }
+.copy-btn {
+  margin-left: auto;
+  min-height: 32px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--lift);
+  box-shadow: 0 0 0 .5px var(--hair-2);
+  color: var(--ink);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform .3s var(--ease), background-color .2s, color .2s;
+}
+.copy-btn:hover { box-shadow: 0 0 0 .5px var(--hair-2), var(--shadow-sm); }
+.copy-btn:active { transform: scale(.96); }
+.copy-btn.is-done { background: var(--tide-soft); color: var(--tide); }
+.copy-text { margin-top: 10px; max-width: 46em; font-size: 16.5px; line-height: 1.6; color: var(--ink); }
+
+/* Screenshots: each group sized to its device. */
+.shot-head { margin-top: 30px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; font-size: 17px; font-weight: 700; letter-spacing: -0.015em; }
+.shot-head small { font-size: 13px; font-weight: 400; color: var(--ink-3); }
+.shot-grid { margin-top: 12px; display: grid; gap: 20px 14px; align-items: start; }
+.shot-grid.portrait { grid-template-columns: repeat(auto-fill, minmax(124px, 1fr)); }
+.shot-grid.landscape { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+.shot-grid.duo { grid-template-columns: .687fr 1.421fr 1.421fr; }
+@media (max-width: 700px) { .shot-grid.duo { grid-template-columns: 1fr 1fr; } .shot-grid.duo .press-shot:first-child { grid-row: span 2; } }
+@media (max-width: 480px) { .shot-grid.duo { grid-template-columns: 1fr; } .shot-grid.duo .press-shot:first-child { grid-row: auto; max-width: 62%; } }
+.press-shot { margin: 0; min-width: 0; }
+.press-shot a {
+  display: block;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--paper-1);
+  box-shadow: 0 0 0 .5px var(--hair-2), var(--shadow-sm);
+  transition: transform .35s var(--ease), box-shadow .3s;
+}
+.press-shot a:hover { transform: translateY(-2px); box-shadow: 0 0 0 .5px var(--hair-2), var(--shadow-md); }
+.press-shot img { display: block; width: 100%; height: auto; }
+.press-shot figcaption { margin-top: 8px; font-size: 13px; line-height: 1.35; }
+.press-shot figcaption b { display: block; font-weight: 600; }
+.press-shot figcaption > span { color: var(--ink-3); }
+
+/* Video. */
+.press-video { margin: 20px 0 0; }
+.press-video video { display: block; width: 100%; height: auto; border-radius: var(--radius-lg); background: var(--paper-1); }
+.press-video figcaption { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; }
+.press-video figcaption p { flex-basis: 100%; max-width: 42em; font-size: 16px; line-height: 1.55; color: var(--ink-2); }
+.press-video figcaption small { font-size: 13px; color: var(--ink-3); }
+
+/* Icon. */
+.icon-card { margin-top: 20px; display: grid; grid-template-columns: 148px minmax(0, 1fr); gap: 32px; align-items: center; padding: 26px 28px; border-radius: var(--radius-lg); background: var(--paper-1); }
+.icon-card > img { width: 148px; height: 148px; filter: drop-shadow(0 10px 22px rgba(20, 22, 28, .16)); }
+.dl-list { list-style: none; margin: 0; padding: 0; }
+.dl-list li { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 11px 0; }
+.dl-list li + li { border-top: 1px solid var(--hair); }
+.dl-list b { display: block; font-size: 15px; font-weight: 600; }
+.dl-list small { display: block; font-size: 13px; color: var(--ink-3); }
+.icon-note { margin-top: 10px; font-size: 13.5px; color: var(--ink-3); }
+@media (max-width: 600px) {
+  .icon-card { grid-template-columns: 1fr; gap: 18px; padding: 22px; }
+  .icon-card > img { width: 112px; height: 112px; }
+}
 
 /* ---------------------------------------------------------------------
    Scroll reveal
