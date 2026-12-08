@@ -554,8 +554,9 @@ a.store:active { transform: scale(.97); }
 .stage {
   --p: 0;
   position: relative;
+  --stage-h: clamp(470px, 58vw, 720px);
   margin-top: clamp(48px, 7vw, 84px);
-  height: clamp(470px, 58vw, 720px);
+  height: var(--stage-h);
   display: flex;
   justify-content: center;
   align-items: flex-start;
@@ -582,16 +583,24 @@ a.store:active { transform: scale(.97); }
   pointer-events: none;
   z-index: 3;
 }
-.stage .phone { position: relative; z-index: 1; }
+/* Phones taller than the stage are cut a few pixels above its bottom,
+   where the fade is already solid. Left to the hero's overflow clip, the
+   composited phone leaked a one-pixel line of its screen below the fade. */
+.stage .phone {
+  --top: 0px;
+  position: relative;
+  z-index: 1;
+  clip-path: inset(-200px -200px calc(100% - var(--stage-h) + var(--top) + 6px) -200px);
+}
 .stage .phone-main { --w: clamp(260px, 27vw, 340px); z-index: 2; }
-.stage .phone-side { --w: clamp(220px, 23vw, 292px); margin-top: clamp(40px, 6vw, 84px); }
+.stage .phone-side { --w: clamp(220px, 23vw, 292px); --top: clamp(40px, 6vw, 84px); margin-top: var(--top); }
 .stage .phone-left { transform: translateX(calc(var(--p) * -36px)) rotate(calc(var(--p) * -1.5deg)); }
 .stage .phone-right { transform: translateX(calc(var(--p) * 36px)) rotate(calc(var(--p) * 1.5deg)); }
 .stage .phone-main { transform: translateY(calc(var(--p) * -14px)); }
 
 @media (max-width: 900px) {
   .stage .phone-side { display: none; }
-  .stage { height: clamp(460px, 120vw, 600px); }
+  .stage { --stage-h: clamp(460px, 120vw, 600px); }
 }
 
 /* Load-in for the hero */
@@ -1537,6 +1546,13 @@ a.store:active { transform: scale(.97); }
   .atv-act { white-space: normal; text-align: right; line-height: 1.25; }
 }
 .atv-rows .ext { width: 14px; height: 14px; color: var(--ink-4); flex: none; }
+/* Below 380px the rows can't fit title, badge, both prices and the link
+   icon: drop the badge and icon so the card doesn't run off the panel. */
+@media (max-width: 380px) {
+  .atv { grid-template-columns: minmax(0, 1fr); }
+  .atv-rows .q, .atv-rows .ext { display: none; }
+  .atv-rows li { padding-inline: 12px 10px; }
+}
 .atv-rows .atv-more { justify-content: flex-start; gap: 7px; font-weight: 600; }
 .atv-more svg { width: 13px; height: 13px; }
 .atv-note {
@@ -1706,7 +1722,11 @@ a.store:active { transform: scale(.97); }
   overflow: hidden;
   -webkit-mask-image: linear-gradient(#000 45%, transparent);
   mask-image: linear-gradient(#000 45%, transparent);
+  container-type: inline-size;
 }
+/* The longest line is 40 monospace characters (about 24em): shrink the
+   type when the tile is too narrow for it rather than clip the line. */
+.json-peek code { font-size: min(1em, 4cqi); }
 @media (max-width: 480px) { .json-peek { font-size: 10.5px; padding-left: 14px; padding-right: 10px; } }
 .json-peek i { font-style: normal; color: var(--ink-2); }
 .json-peek s { text-decoration: none; color: var(--tide); }
@@ -1996,7 +2016,10 @@ a.store:active { transform: scale(.97); }
   line-height: 1.15;
   color: var(--ink);
   margin-bottom: 16px;
+  overflow-wrap: break-word;
 }
+/* German legal words (Verbraucherstreitbeilegung) outgrow a 320px screen. */
+@media (max-width: 400px) { .prose h2 { hyphens: auto; } }
 .prose h3 {
   font-size: 19px;
   font-weight: 650;
