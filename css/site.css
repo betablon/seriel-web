@@ -1944,6 +1944,16 @@ a.store:active { transform: scale(.97); }
 .footer .brand img { width: 24px; height: 24px; border-radius: 6px; }
 .footer-cols { display: flex; flex-wrap: wrap; gap: 28px 64px; }
 .footer-col b { display: block; color: var(--ink); font-weight: 600; font-size: 13.5px; margin-bottom: 10px; }
+/* The Eiland Studio mark: the 16 px tile, drawn on the pixel grid, so exactly 16 px. The sea green
+   tile disappears on the dark ground, so dark mode shows the creme tile (sea on creme). */
+.footer-col b img { display: inline-block; width: 16px; height: 16px; vertical-align: -3px; margin-right: 7px; }
+.footer-col b .mark-on-dark { display: none; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .footer-col b .mark-on-light { display: none; }
+  :root:not([data-theme="light"]) .footer-col b .mark-on-dark { display: inline-block; }
+}
+:root[data-theme="dark"] .footer-col b .mark-on-light { display: none; }
+:root[data-theme="dark"] .footer-col b .mark-on-dark { display: inline-block; }
 .footer-col ul { list-style: none; display: grid; gap: 8px; }
 .footer-col a { text-decoration: none; color: var(--ink-3); }
 .footer-col a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
