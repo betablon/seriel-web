@@ -2,3 +2,7 @@
 # reads to trust seriel.app for the app's Trakt sign-in callback.
 include:
   - .well-known
+# Everything else here is published unless it is listed below. The scripts
+# that build the press kit and favicons stay in the repo, off seriel.app.
+exclude:
+  - scripts
