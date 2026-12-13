@@ -534,6 +534,26 @@ a.store:active { transform: scale(.97); }
   box-shadow: 0 0 0 .5px var(--hair-2), var(--shadow-md);
 }
 
+/* News pill: the newest Seriel post on eilandstudio.com (region news-pill, filled by the shared
+   tools in eiland-studio-web). Opens in a new tab. */
+.news-pill {
+  display: inline-flex; align-items: center; gap: 9px;
+  max-width: 100%;
+  margin-bottom: 22px;
+  padding: 5px 14px 5px 5px;
+  border-radius: 999px;
+  background: var(--paper-1);
+  box-shadow: 0 0 0 1px var(--hair-2);
+  color: var(--ink-2);
+  font-size: 14px; line-height: 1.35;
+  text-align: left;
+  text-decoration: none;
+  transition: color .2s var(--ease), box-shadow .2s var(--ease);
+}
+.news-pill:hover { color: var(--ink); box-shadow: 0 0 0 1px var(--ink-4); }
+.news-pill b { flex: none; padding: 3px 9px; border-radius: 999px; background: var(--tide-soft); color: var(--tide); font-size: 12px; font-weight: 600; white-space: nowrap; }
+@media (max-width: 560px) { .news-pill { border-radius: 18px; font-size: 13px; } }
+
 .hero .display { max-width: 11.5ch; margin: 14px auto 0; text-wrap: balance; }
 .hero .lead { max-width: 33em; margin: 26px auto 0; }
 
