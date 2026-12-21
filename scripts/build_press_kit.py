@@ -40,7 +40,6 @@ SHOTS = [
         ("07-hall-of-fame.png", "06-hall-of-fame"),
         ("08-discover.png", "07-search-by-genre"),
         ("09-profile.png", "08-profile"),
-        ("10-archive.png", "09-this-week-over-the-years"),
     ]),
     ("ipad", "en/ipad", [
         ("01-today.png", "01-today"),
@@ -88,8 +87,7 @@ Contents
                            (1024 px and 512 px)
   screenshots/iphone/      iPhone, 1320 x 2868: Today, show page, one-tap
                            mark and rating, Schedule, Library, Hall of
-                           Fame, search by genre, Profile, This week over
-                           the years
+                           Fame, search by genre, Profile
   screenshots/ipad/        iPad, landscape, 2752 x 2064: Today, show page,
                            episodes, Hall of Fame
   screenshots/iphone-duo/  iPhone Duo: Today on the closed cover screen

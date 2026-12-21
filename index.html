@@ -86,7 +86,6 @@
   <symbol id="i-play-circle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M10 8.6v6.8l5.6-3.4z" fill="currentColor" stroke="none"/></symbol>
   <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v8.2M8.6 12.6L12 16l3.4-3.4"/></symbol>
   <symbol id="i-person" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.8 20.5c.9-3.8 3.8-6 7.2-6s6.3 2.2 7.2 6" stroke-linecap="round"/></symbol>
-  <symbol id="i-history" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.8 12a8.2 8.2 0 1 0 2.4-5.8L3.8 8.6"/><path d="M3.8 4.4v4.2H8M12 8v4.4l2.8 1.8"/></symbol>
   <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3.5 5.6c2.9-1.3 5.8-1.1 8.5.8 2.7-1.9 5.6-2.1 8.5-.8v13c-2.9-1.3-5.8-1.1-8.5.8-2.7-1.9-5.6-2.1-8.5-.8z"/><path d="M12 6.4v13" stroke-linecap="round"/></symbol>
   <symbol id="i-bag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.2 8h13.6l-.9 12.5H6.1z"/><path d="M8.8 10.5V7a3.2 3.2 0 0 1 6.4 0v3.5"/></symbol>
   <symbol id="i-tag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3.5 12.3V4.6a1.1 1.1 0 0 1 1.1-1.1h7.7l8.4 8.4a1.4 1.4 0 0 1 0 2l-6.6 6.6a1.4 1.4 0 0 1-2 0z"/><circle cx="8.2" cy="8.2" r="1.5" fill="currentColor" stroke="none"/></symbol>
@@ -266,12 +265,12 @@
           <h2 class="h2" id="today-title"><span lang="en">Pick up right where you left off.</span><span lang="de">Weiter, genau da, wo du aufgehört hast.</span></h2>
         </div>
         <p class="lead">
-          <span lang="en">Today opens on the next episode of the show you&rsquo;re in the middle of, with the rest of your queue lined up behind it. Watched it? One tap on the check, then say how it was. Further down, the same week in years gone by.</span>
-          <span lang="de">Heute öffnet mit der nächsten Folge der Serie, in der du gerade steckst, dahinter wartet der Rest deiner Liste. Gesehen? Ein Tipp auf den Haken, dann sag, wie sie war. Weiter unten wartet dieselbe Woche aus früheren Jahren.</span>
+          <span lang="en">Today opens on the next episode of the show you&rsquo;re in the middle of, with the rest of your queue lined up behind it. Watched it? One tap on the check, then say how it was. Further down: what airs soon and which premieres are coming.</span>
+          <span lang="de">Heute öffnet mit der nächsten Folge der Serie, in der du gerade steckst, dahinter wartet der Rest deiner Liste. Gesehen? Ein Tipp auf den Haken, dann sag, wie sie war. Weiter unten: was bald läuft und welche Premieren kommen.</span>
         </p>
       </div>
 
-      <div class="panel device-panel device-pair reveal-scale">
+      <div class="panel device-panel reveal-scale">
         <div class="device">
           <div class="phone" role="group" data-label-en="Seriel on iPhone: the Today tab" data-label-de="Seriel auf dem iPhone: der Tab Heute" aria-label="Seriel on iPhone: the Today tab">
             <div class="screen shot" data-demo="today">
@@ -292,23 +291,12 @@
           <p class="try-hint"><span lang="en">Try it: tap the check.</span><span lang="de">Probier es aus: Tippe auf den Haken.</span></p>
         </div>
 
-        <div class="device device-second">
-          <div class="phone" role="img" data-label-en="Further down Seriel’s Today tab: This week, over the years, with The Office, which you finished in this week two years ago." data-label-de="Weiter unten im Tab Heute: „Diese Woche in früheren Jahren“, mit The Office, das du in dieser Woche vor zwei Jahren beendet hast." aria-label="Further down Seriel’s Today tab: This week, over the years, with The Office, which you finished in this week two years ago.">
-            <div class="screen shot">
-              <img class="shot-img" src="/images/screens/iphone-archive-660.webp" srcset="/images/screens/iphone-archive-660.webp 660w, /images/screens/iphone-archive-990.webp 990w" sizes="(max-width: 480px) 290px, 330px" width="660" height="1434" alt="" decoding="async" loading="lazy">
-              <div class="island"></div>
-            </div>
-          </div>
-          <p class="try-hint quiet"><span lang="en">This week, over the years.</span><span lang="de">Diese Woche in früheren Jahren.</span></p>
-        </div>
+        <ul class="facts">
+          <li class="reveal" style="--d:0"><svg aria-hidden="true"><use href="#i-play-circle"/></svg><div><b><span lang="en">One tap to mark it</span><span lang="de">Ein Tipp zum Abhaken</span></b><span lang="en">The same check everywhere: on Today, on your queue and on every episode. Today moves straight on to the next one.</span><span lang="de">Derselbe Haken überall: auf Heute, in deiner Liste und bei jeder Folge. Heute springt sofort zur nächsten.</span></div></li>
+          <li class="reveal" style="--d:1"><svg aria-hidden="true"><use href="#i-star"/></svg><div><b><span lang="en">Rate while it&rsquo;s fresh</span><span lang="de">Bewerten, solange es frisch ist</span></b><span lang="en">Half stars included. Your ratings build your record and your Hall of Fame.</span><span lang="de">Halbe Sterne inklusive. Deine Bewertungen ergeben deine Bilanz und deine Hall of Fame.</span></div></li>
+          <li class="reveal" style="--d:2"><svg aria-hidden="true"><use href="#i-calendar-clock"/></svg><div><b><span lang="en">Your year in TV</span><span lang="de">Dein Serienjahr</span></b><span lang="en">Every January, last year in numbers: episodes, hours, top shows, busiest month and more. It starts with 2026.</span><span lang="de">Jeden Januar das letzte Jahr in Zahlen: Folgen, Stunden, Top-Serien, stärkster Monat und mehr. Los geht es mit 2026.</span></div></li>
+        </ul>
       </div>
-
-      <ul class="facts feature-grid">
-        <li class="reveal" style="--d:0"><svg aria-hidden="true"><use href="#i-play-circle"/></svg><div><b><span lang="en">One tap to mark it</span><span lang="de">Ein Tipp zum Abhaken</span></b><span lang="en">The same check everywhere: on Today, on your queue and on every episode. Today moves straight on to the next one.</span><span lang="de">Derselbe Haken überall: auf Heute, in deiner Liste und bei jeder Folge. Heute springt sofort zur nächsten.</span></div></li>
-        <li class="reveal" style="--d:1"><svg aria-hidden="true"><use href="#i-star"/></svg><div><b><span lang="en">Rate while it&rsquo;s fresh</span><span lang="de">Bewerten, solange es frisch ist</span></b><span lang="en">Half stars included. Your ratings build your record and your Hall of Fame.</span><span lang="de">Halbe Sterne inklusive. Deine Bewertungen ergeben deine Bilanz und deine Hall of Fame.</span></div></li>
-        <li class="reveal" style="--d:2"><svg aria-hidden="true"><use href="#i-history"/></svg><div><b><span lang="en">This week, over the years</span><span lang="de">Diese Woche in früheren Jahren</span></b><span lang="en">What you watched in this same week last year, and the shows you started or finished then.</span><span lang="de">Was du letztes Jahr in derselben Woche geschaut hast, und welche Serien du da angefangen oder beendet hast.</span></div></li>
-        <li class="reveal" style="--d:3"><svg aria-hidden="true"><use href="#i-calendar-clock"/></svg><div><b><span lang="en">Look back five years</span><span lang="de">Fünf Jahre zurückblicken</span> <span class="pro">Pro</span></b><span lang="en">Page back through this week in each of the last five years, not just last year.</span><span lang="de">Blättere durch diese Woche in jedem der letzten fünf Jahre, nicht nur im letzten.</span></div></li>
-      </ul>
     </div>
   </section>
 
@@ -786,7 +774,6 @@
             <li><svg aria-hidden="true"><use href="#i-eye-slash"/></svg><div><b><span lang="en">Hide spoilers</span><span lang="de">Spoiler ausblenden</span></b><span lang="en">Blurred stills, held-back titles and covered synopses until you&rsquo;ve watched.</span><span lang="de">Verschwommene Standbilder, zurückgehaltene Titel und verdeckte Inhalte, bis du geschaut hast.</span></div></li>
             <li><svg aria-hidden="true"><use href="#i-mask"/></svg><div><b><span lang="en">Set reality apart</span><span lang="de">Reality für sich</span></b><span lang="en">Reality TV in a section of its own.</span><span lang="de">Reality-TV in einem eigenen Bereich.</span></div></li>
             <li><svg aria-hidden="true"><use href="#i-renew"/></svg><div><b><span lang="en">Log rewatches</span><span lang="de">Nochmal schauen</span></b><span lang="en">Watch a finished show again and log every episode, each with its own date.</span><span lang="de">Schau eine beendete Serie nochmal und trag jede Folge mit eigenem Datum ein.</span></div></li>
-            <li><svg aria-hidden="true"><use href="#i-calendar-clock"/></svg><div><b><span lang="en">Look back five years</span><span lang="de">Fünf Jahre zurückblicken</span></b><span lang="en">This week in each of the last five years, not just last year.</span><span lang="de">Diese Woche in jedem der letzten fünf Jahre, nicht nur im letzten.</span></div></li>
           </ul>
           <p class="plan-billing">
             <span lang="en"><b>Monthly, yearly or once, with no subscription.</b> Family Sharing included. You&rsquo;ll see the price for your country in the App Store before you buy, and you can cancel a subscription any time in your Apple account.</span>
@@ -850,8 +837,8 @@
         <details>
           <summary><span lang="en">Is Seriel free?</span><span lang="de">Ist Seriel kostenlos?</span></summary>
           <div class="answer">
-            <p lang="en">Yes. The free plan keeps up to 10 shows in live sync, with alerts for them, plus an unlimited watchlist, ratings, reviews, a one-time Trakt import and last year in &ldquo;This week, over the years&rdquo;. Seriel Pro removes the limit and adds two-way Trakt sync, alerts for every show, where to watch, recaps after a break, your Apple TV purchases and price drops, spoiler hiding, a separate reality section, rewatches and five years of looking back. Pro is available monthly, yearly or as a one-time purchase.</p>
-            <p lang="de">Ja. Der kostenlose Plan hält bis zu 10 Serien aktiv, mit Mitteilungen dafür, dazu eine unbegrenzte Merkliste, Bewertungen, Rezensionen, einen einmaligen Trakt-Import und das letzte Jahr von &bdquo;Diese Woche in früheren Jahren&ldquo;. Seriel Pro hebt die Grenze auf und bringt Trakt-Sync in beide Richtungen, Mitteilungen für jede Serie, Streaming-Verfügbarkeit, Rückblicke nach einer Pause, deine Apple TV-Käufe und Preissenkungen, Spoilerschutz, einen eigenen Reality-Bereich, Nochmal schauen und fünf Jahre zurückblicken. Pro gibt es monatlich, jährlich oder als Einmalkauf.</p>
+            <p lang="en">Yes. The free plan keeps up to 10 shows in live sync, with alerts for them, plus an unlimited watchlist, ratings, reviews, a one-time Trakt import and, every January, last year as a story (&ldquo;Your year in TV&rdquo;). Seriel Pro removes the limit and adds two-way Trakt sync, alerts for every show, where to watch, recaps after a break, your Apple TV purchases and price drops, spoiler hiding, a separate reality section and rewatches. Pro is available monthly, yearly or as a one-time purchase.</p>
+            <p lang="de">Ja. Der kostenlose Plan hält bis zu 10 Serien aktiv, mit Mitteilungen dafür, dazu eine unbegrenzte Merkliste, Bewertungen, Rezensionen, einen einmaligen Trakt-Import und jeden Januar dein vergangenes Jahr zum Durchblättern (&bdquo;Dein Serienjahr&ldquo;). Seriel Pro hebt die Grenze auf und bringt Trakt-Sync in beide Richtungen, Mitteilungen für jede Serie, Streaming-Verfügbarkeit, Rückblicke nach einer Pause, deine Apple TV-Käufe und Preissenkungen, Spoilerschutz, einen eigenen Reality-Bereich und Nochmal schauen. Pro gibt es monatlich, jährlich oder als Einmalkauf.</p>
           </div>
         </details>
         <details>
