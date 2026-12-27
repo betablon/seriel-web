@@ -337,11 +337,11 @@
             <div class="answer">
               <div lang="en">
                 <p>Each show page shows what people think, from Trakt&rsquo;s community, with your own review first. Tap the pencil to write: a comment any time, or a review once you&rsquo;ve finished a season. Mark anything that gives the story away as a spoiler.</p>
-                <p>What you write is kept on your device. If you sync with Trakt (Pro), it&rsquo;s posted to Trakt, where it&rsquo;s public under your username. Trakt needs at least five words, so shorter comments stay on your device.</p>
+                <p>What you write is kept on your device, and in your own iCloud so your other devices have it too. If you sync with Trakt (Pro), it&rsquo;s posted to Trakt instead, where it&rsquo;s public under your username. Trakt needs at least five words, so shorter comments stay on your device.</p>
               </div>
               <div lang="de">
                 <p>Auf jeder Serienseite siehst du, was die Trakt-Community denkt, deine eigene Rezension zuerst. Mit dem Stift schreibst du selbst: einen Kommentar jederzeit oder eine Rezension, sobald du eine Staffel beendet hast. Markiere alles als Spoiler, was die Handlung verrät.</p>
-                <p>Was du schreibst, bleibt auf deinem Gerät. Synchronisierst du mit Trakt (Pro), wird es bei Trakt veröffentlicht und ist dort öffentlich mit deinem Benutzernamen sichtbar. Trakt verlangt mindestens fünf Wörter; kürzere Kommentare bleiben daher auf deinem Gerät.</p>
+                <p>Was du schreibst, liegt auf deinem Gerät und in deiner eigenen iCloud, damit auch deine anderen Geräte es haben. Synchronisierst du mit Trakt (Pro), wird es stattdessen bei Trakt veröffentlicht und ist dort öffentlich mit deinem Benutzernamen sichtbar. Trakt verlangt mindestens fünf Wörter; kürzere Kommentare bleiben daher auf deinem Gerät.</p>
               </div>
             </div>
           </details>
@@ -397,7 +397,7 @@
                   <li>Enter your Trakt username: the name in your profile&rsquo;s address, trakt.tv/users/&hellip;</li>
                   <li>Keep Seriel open while it copies your shows and progress, watch dates, watchlist, ratings and reviews. Big libraries take a minute or two.</li>
                 </ol>
-                <p>The import is a one-time copy per device. Nothing on Trakt changes, and the two don&rsquo;t stay in sync afterwards; that&rsquo;s what two-way sync in Seriel Pro is for.</p>
+                <p>The import is a one-time copy. Nothing on Trakt changes, and the two don&rsquo;t stay in sync afterwards; that&rsquo;s what two-way sync in Seriel Pro is for.</p>
               </div>
               <div lang="de">
                 <ol class="steps">
@@ -405,7 +405,7 @@
                   <li>Gib deinen Trakt-Benutzernamen ein: den Namen in der Adresse deines Profils, trakt.tv/users/&hellip;</li>
                   <li>Lass Seriel geöffnet, während Serien und Fortschritt, Daten, Merkliste, Bewertungen und Rezensionen übernommen werden. Große Bibliotheken brauchen ein bis zwei Minuten.</li>
                 </ol>
-                <p>Der Import ist eine einmalige Kopie pro Gerät. Auf Trakt ändert sich nichts, und beide bleiben danach nicht synchron; dafür gibt es die Synchronisierung in Seriel Pro.</p>
+                <p>Der Import ist eine einmalige Kopie. Auf Trakt ändert sich nichts, und beide bleiben danach nicht synchron; dafür gibt es die Synchronisierung in Seriel Pro.</p>
               </div>
             </div>
           </details>
@@ -452,7 +452,7 @@
               <div lang="en">
                 <p>Go to <strong>Settings &rsaquo; Account &rsaquo; Sign out</strong> and choose:</p>
                 <ul>
-                  <li><strong>Sign Out</strong> keeps your library on this device. Seriel first copies your watch history, with dates, so nothing is lost.</li>
+                  <li><strong>Sign Out</strong> keeps your library. Seriel first copies your watch history, with dates, so nothing is lost. If iCloud sync is on, your library syncs through iCloud from then on, and your other devices are signed out of Trakt too.</li>
                   <li><strong>Sign Out and Remove Library</strong> clears the library from this device and starts Seriel fresh.</li>
                 </ul>
                 <p>Either way, Seriel also revokes its access on Trakt; your Trakt account is otherwise left as it is. If you&rsquo;re offline when you sign out, remove Seriel from your <a href="https://trakt.tv/oauth/authorized_applications" rel="noopener">authorised apps on Trakt</a> yourself.</p>
@@ -460,7 +460,7 @@
               <div lang="de">
                 <p>Geh zu <strong>Einstellungen &rsaquo; Konto &rsaquo; Abmelden</strong> und wähle:</p>
                 <ul>
-                  <li><strong>Abmelden</strong> behält deine Bibliothek auf diesem Gerät. Seriel kopiert vorher deinen Verlauf mit Datum, damit nichts verloren geht.</li>
+                  <li><strong>Abmelden</strong> behält deine Bibliothek. Seriel kopiert vorher deinen Verlauf mit Datum, damit nichts verloren geht. Ist die Synchronisierung über iCloud eingeschaltet, läuft deine Bibliothek ab dann über iCloud, und auch deine anderen Geräte werden bei Trakt abgemeldet.</li>
                   <li><strong>Abmelden und Bibliothek entfernen</strong> entfernt die Bibliothek von diesem Gerät und startet Seriel neu.</li>
                 </ul>
                 <p>In beiden Fällen widerruft Seriel auch seinen Zugriff bei Trakt; dein Trakt-Konto bleibt sonst unberührt. Bist du beim Abmelden offline, entferne Seriel selbst aus deinen <a href="https://trakt.tv/oauth/authorized_applications" rel="noopener">autorisierten Apps bei Trakt</a>.</p>
@@ -477,8 +477,8 @@
           <details id="sync-paused">
             <summary><span lang="en">Why does Settings say my sync is paused?</span><span lang="de">Warum zeigen die Einstellungen, dass mein Sync pausiert ist?</span></summary>
             <div class="answer">
-              <p lang="en">Two-way sync is part of Seriel Pro, so it pauses when Pro ends. Your library keeps everything you did in the meantime. Get Pro again and tap <strong>Resume Trakt sync</strong>; Seriel shows you what changed on each side before sending anything.</p>
-              <p lang="de">Die Synchronisierung gehört zu Seriel Pro und pausiert deshalb, wenn Pro endet. Deine Bibliothek behält alles, was du in der Zwischenzeit tust. Hol dir Pro wieder und tippe auf <strong>Trakt-Synchronisierung fortsetzen</strong>; Seriel zeigt dir, was sich auf beiden Seiten geändert hat, bevor etwas übertragen wird.</p>
+              <p lang="en">Two-way sync is part of Seriel Pro, so it pauses when Pro ends. Your library keeps everything you did in the meantime. After about a day it usually moves to iCloud, so your devices stay in step. Get Pro again and tap <strong>Resume Trakt sync</strong>; Seriel shows you what changed on each side before sending anything.</p>
+              <p lang="de">Die Synchronisierung gehört zu Seriel Pro und pausiert deshalb, wenn Pro endet. Deine Bibliothek behält alles, was du in der Zwischenzeit tust. Nach etwa einem Tag zieht sie in der Regel in deine iCloud um, damit deine Geräte gleich bleiben. Hol dir Pro wieder und tippe auf <strong>Trakt-Synchronisierung fortsetzen</strong>; Seriel zeigt dir, was sich auf beiden Seiten geändert hat, bevor etwas übertragen wird.</p>
             </div>
           </details>
         </div>
@@ -567,8 +567,8 @@
           <details id="pro-ends">
             <summary><span lang="en">What happens when Pro ends?</span><span lang="de">Was passiert, wenn Pro endet?</span></summary>
             <div class="answer">
-              <p lang="en">Your library stays exactly as it is. Up to ten shows stay in live sync; the rest show as &ldquo;Tracking paused&rdquo;, kept but not updated. Trakt sync and any rewatch you&rsquo;re in the middle of pause, and the Pro tools switch off. Get Pro again and everything picks up where it left off.</p>
-              <p lang="de">Deine Bibliothek bleibt genau so, wie sie ist. Bis zu zehn Serien bleiben aktiv; der Rest erscheint als &bdquo;Verfolgen pausiert&ldquo;, gespeichert, aber nicht aktualisiert. Der Trakt-Sync und ein laufendes erneutes Anschauen pausieren, und die Pro-Werkzeuge schalten sich ab. Mit Pro geht alles da weiter, wo es aufgehört hat.</p>
+              <p lang="en">Your library stays exactly as it is. Up to ten shows stay in live sync; the rest show as &ldquo;Tracking paused&rdquo;, kept but not updated. Trakt sync and any rewatch you&rsquo;re in the middle of pause, and the Pro tools switch off. Your devices stay in step through iCloud. Get Pro again and everything picks up where it left off.</p>
+              <p lang="de">Deine Bibliothek bleibt genau so, wie sie ist. Bis zu zehn Serien bleiben aktiv; der Rest erscheint als &bdquo;Verfolgen pausiert&ldquo;, gespeichert, aber nicht aktualisiert. Der Trakt-Sync und ein laufendes erneutes Anschauen pausieren, und die Pro-Werkzeuge schalten sich ab. Deine Geräte bleiben über iCloud gleich. Mit Pro geht alles da weiter, wo es aufgehört hat.</p>
             </div>
           </details>
           <details id="lifetime">
@@ -588,22 +588,42 @@
           <details id="where-stored">
             <summary><span lang="en">Where is my library stored?</span><span lang="de">Wo ist meine Bibliothek gespeichert?</span></summary>
             <div class="answer">
-              <p lang="en">On your device, and in its iCloud backup if you use iCloud Backup. Seriel has no servers, so I don&rsquo;t have a copy. If you sync with Trakt (Pro), your history, ratings, watchlist and the reviews you post are also on your Trakt account. With Pro, the shows you&rsquo;re rewatching are also noted in your own iCloud, so every device knows; I can&rsquo;t see that either.</p>
-              <p lang="de">Auf deinem Gerät und, wenn du iCloud-Backup nutzt, in dessen Backup. Seriel hat keine Server, ich habe also keine Kopie. Synchronisierst du mit Trakt (Pro), liegen Verlauf, Bewertungen, Merkliste und die veröffentlichten Rezensionen zusätzlich in deinem Trakt-Konto. Mit Pro steht außerdem in deiner eigenen iCloud, welche Serien du gerade erneut siehst, damit jedes Gerät es weiß; auch das kann ich nicht sehen.</p>
+              <p lang="en">On your devices and in your own iCloud, which keeps them in step, plus in your iCloud backup if you use one. Seriel has no servers, so I don&rsquo;t have a copy, and I can&rsquo;t see what&rsquo;s in your iCloud.</p>
+              <p lang="en">If you sync with Trakt (Pro), your history, ratings, watchlist and the reviews you post are on your Trakt account instead. Your iCloud then only holds what Trakt can&rsquo;t: some of your settings, the shows you stopped tracking, the shows you&rsquo;re rewatching, and a few details syncing needs, such as your Trakt username. The full list is in the <a href="/privacy/#en-icloud">privacy policy</a>.</p>
+              <p lang="de">Auf deinen Geräten und in deiner eigenen iCloud, die sie gleich hält, und, wenn du eins nutzt, in deinem iCloud-Backup. Seriel hat keine Server, ich habe also keine Kopie, und was in deiner iCloud liegt, kann ich nicht sehen.</p>
+              <p lang="de">Synchronisierst du mit Trakt (Pro), liegen Verlauf, Bewertungen, Merkliste und die veröffentlichten Rezensionen stattdessen in deinem Trakt-Konto. In deiner iCloud steht dann nur, was Trakt nicht kann: einige Einstellungen, die Serien, die du nicht mehr verfolgst, die Serien, die du gerade erneut siehst, und ein paar Angaben, die der Abgleich braucht, etwa dein Trakt-Benutzername. Die ganze Liste steht in der <a href="/privacy/#de-icloud">Datenschutzerklärung</a>.</p>
             </div>
           </details>
           <details id="new-iphone">
             <summary><span lang="en">How do I move to a new iPhone?</span><span lang="de">Wie ziehe ich auf ein neues iPhone um?</span></summary>
             <div class="answer">
-              <p lang="en">Set up the new iPhone from an iCloud backup of the old one, or transfer directly from your old iPhone when you set it up. Your Seriel library comes along with everything else. If you use Trakt sync (Pro), you can also simply sign in again. Without a backup or Trakt I can&rsquo;t restore a library, because I never had a copy.</p>
-              <p lang="de">Richte das neue iPhone aus einem iCloud-Backup des alten ein oder übertrage die Daten bei der Einrichtung direkt vom alten iPhone. Deine Seriel-Bibliothek kommt mit allem anderen mit. Nutzt du Trakt-Sync (Pro), kannst du dich auch einfach wieder anmelden. Ohne Backup oder Trakt kann ich eine Bibliothek nicht wiederherstellen, weil ich nie eine Kopie hatte.</p>
+              <p lang="en">Set up the new iPhone from an iCloud backup of the old one, or transfer directly from your old iPhone when you set it up. Your Seriel library comes along with everything else. If you&rsquo;d rather start clean, install Seriel, and its first page offers <strong>Use my library from iCloud</strong>. If you use Trakt sync (Pro), sign in to Trakt again. Without iCloud, a backup or Trakt I can&rsquo;t restore a library, because I never had a copy.</p>
+              <p lang="de">Richte das neue iPhone aus einem iCloud-Backup des alten ein oder übertrage die Daten bei der Einrichtung direkt vom alten iPhone. Deine Seriel-Bibliothek kommt mit allem anderen mit. Willst du lieber frisch anfangen, installiere Seriel; die erste Seite bietet dir dann <strong>Meine Bibliothek aus iCloud</strong> an. Nutzt du Trakt-Sync (Pro), melde dich wieder bei Trakt an. Ohne iCloud, Backup oder Trakt kann ich eine Bibliothek nicht wiederherstellen, weil ich nie eine Kopie hatte.</p>
             </div>
           </details>
           <details id="ipad">
             <summary><span lang="en">Does my library sync between iPhone and iPad?</span><span lang="de">Synchronisiert sich meine Bibliothek zwischen iPhone und iPad?</span></summary>
             <div class="answer">
-              <p lang="en">Each device keeps its own library. To keep several devices in step, connect each one to the same Trakt account with Seriel Pro. Rewatches follow you on their own: with Pro, iCloud tells your other devices which shows you&rsquo;re rewatching. A Pro purchase works on all devices with the same Apple Account.</p>
-              <p lang="de">Jedes Gerät hat seine eigene Bibliothek. Um mehrere Geräte gleich zu halten, verbinde jedes mit Seriel Pro mit demselben Trakt-Konto. Erneutes Ansehen läuft von selbst mit: Mit Pro sagt iCloud deinen anderen Geräten, welche Serien du gerade erneut siehst. Ein Pro-Kauf gilt auf allen Geräten mit demselben Apple Account.</p>
+              <div lang="en">
+                <p>Yes, through your own iCloud. It&rsquo;s free and on from the start. What you&rsquo;ve watched, your watchlist, ratings and reviews, the shows you stopped tracking and your spoiler, reality and streaming settings are the same on all your devices.</p>
+                <ul>
+                  <li>Each device needs Seriel 1.1 or later and has to be signed in to iCloud with the same Apple Account.</li>
+                  <li>If two devices already have different libraries, Seriel asks once whether to combine them.</li>
+                  <li>You can turn it off under <strong>Settings &rsaquo; Account &rsaquo; Sync with iCloud</strong>. That device then keeps a library of its own, and what&rsquo;s already in your iCloud stays there.</li>
+                  <li>If you sync with Trakt (Pro), Trakt keeps your library the same instead. Sign in to the same Trakt account on each device.</li>
+                </ul>
+                <p>With Pro, iCloud also tells your other devices which shows you&rsquo;re rewatching. A Pro purchase works on all devices with the same Apple Account.</p>
+              </div>
+              <div lang="de">
+                <p>Ja, über deine eigene iCloud. Das ist kostenlos und von Anfang an eingeschaltet. Was du gesehen hast, deine Merkliste, Bewertungen und Rezensionen, die Serien, die du nicht mehr verfolgst, und deine Einstellungen zu Spoilern, Reality und Streaming sind auf all deinen Geräten gleich.</p>
+                <ul>
+                  <li>Jedes Gerät braucht Seriel 1.1 oder neuer und muss mit demselben Apple Account bei iCloud angemeldet sein.</li>
+                  <li>Haben zwei Geräte schon verschiedene Bibliotheken, fragt Seriel einmal, ob es sie zusammenführen soll.</li>
+                  <li>Ausschalten kannst du es unter <strong>Einstellungen &rsaquo; Konto &rsaquo; Mit iCloud synchronisieren</strong>. Das Gerät hat dann eine eigene Bibliothek, und was schon in deiner iCloud liegt, bleibt dort.</li>
+                  <li>Synchronisierst du mit Trakt (Pro), hält Trakt deine Bibliothek gleich. Melde dich dafür auf jedem Gerät beim selben Trakt-Konto an.</li>
+                </ul>
+                <p>Mit Pro sagt iCloud deinen anderen Geräten außerdem, welche Serien du gerade erneut siehst. Ein Pro-Kauf gilt auf allen Geräten mit demselben Apple Account.</p>
+              </div>
             </div>
           </details>
           <details id="delete">
@@ -611,21 +631,21 @@
             <div class="answer">
               <div lang="en">
                 <ul>
-                  <li>If you&rsquo;re signed in to Trakt, sign out first (<strong>Settings &rsaquo; Account &rsaquo; Sign out</strong>). iOS keeps the Trakt sign-in in the keychain even after the app is deleted, until you install Seriel again.</li>
-                  <li>Delete the Seriel app. That removes everything else it stored on the device.</li>
+                  <li>If you&rsquo;re signed in to Trakt, choose <strong>Settings &rsaquo; Account &rsaquo; Sign out &rsaquo; Sign Out and Remove Library</strong>. Otherwise iOS keeps the Trakt sign-in in the keychain even after the app is deleted, until you install Seriel again. Data on your Trakt account is managed on trakt.tv.</li>
+                  <li>If you don&rsquo;t use Trakt, choose <strong>Settings &rsaquo; Account &rsaquo; Remove library &rsaquo; Remove from All Devices</strong>. That clears Seriel on all your devices and deletes your library from your iCloud. <strong>Remove from This Device</strong> leaves your iCloud and your other devices as they are.</li>
+                  <li>Some smaller things, such as your settings, stay in your iCloud after that. To delete everything Seriel keeps there, go to Settings &rsaquo; your name &rsaquo; iCloud &rsaquo; Manage Storage &rsaquo; Seriel.</li>
+                  <li>Delete the Seriel app. That removes what it stored on the device, but not what&rsquo;s in your iCloud.</li>
                   <li>If you use iCloud Backup, older backups may still contain the app&rsquo;s data until they&rsquo;re replaced or you delete them (Settings &rsaquo; your name &rsaquo; iCloud &rsaquo; Manage Storage &rsaquo; Backups).</li>
-                  <li>If you&rsquo;ve rewatched shows with Pro, Seriel keeps a small note of them in your iCloud. Deleting the app leaves it there; remove it under Settings &rsaquo; your name &rsaquo; iCloud &rsaquo; Manage Storage &rsaquo; Seriel.</li>
-                  <li>If you&rsquo;re signed in to Trakt, <strong>Sign Out and Remove Library</strong> clears Seriel without deleting the app, and deletes that note from your iCloud too. Data on your Trakt account is managed on trakt.tv.</li>
                 </ul>
                 <p>I don&rsquo;t hold any of your data apart from emails you&rsquo;ve sent me; ask me and I&rsquo;ll delete those too. See the <a href="/privacy/">privacy policy</a>.</p>
               </div>
               <div lang="de">
                 <ul>
-                  <li>Bist du bei Trakt angemeldet, melde dich zuerst ab (<strong>Einstellungen &rsaquo; Konto &rsaquo; Abmelden</strong>). iOS behält die Trakt-Anmeldung im Schlüsselbund auch nach dem Löschen der App, bis du Seriel erneut installierst.</li>
-                  <li>Lösche die App Seriel. Damit ist alles andere entfernt, was sie auf dem Gerät gespeichert hat.</li>
+                  <li>Bist du bei Trakt angemeldet, wähle <strong>Einstellungen &rsaquo; Konto &rsaquo; Abmelden &rsaquo; Abmelden und Bibliothek entfernen</strong>. Sonst behält iOS die Trakt-Anmeldung im Schlüsselbund auch nach dem Löschen der App, bis du Seriel erneut installierst. Daten in deinem Trakt-Konto verwaltest du auf trakt.tv.</li>
+                  <li>Nutzt du Trakt nicht, wähle <strong>Einstellungen &rsaquo; Konto &rsaquo; Bibliothek entfernen &rsaquo; Von allen Geräten entfernen</strong>. Das leert Seriel auf all deinen Geräten und löscht deine Bibliothek aus deiner iCloud. <strong>Von diesem Gerät entfernen</strong> lässt deine iCloud und deine anderen Geräte, wie sie sind.</li>
+                  <li>Ein paar kleinere Dinge, etwa deine Einstellungen, bleiben danach in deiner iCloud. Alles, was Seriel dort speichert, löschst du unter Einstellungen &rsaquo; dein Name &rsaquo; iCloud &rsaquo; Speicher verwalten &rsaquo; Seriel.</li>
+                  <li>Lösche die App Seriel. Damit ist entfernt, was sie auf dem Gerät gespeichert hat, aber nicht, was in deiner iCloud liegt.</li>
                   <li>Nutzt du iCloud-Backup, können ältere Backups die Daten der App noch enthalten, bis sie ersetzt werden oder du sie löschst (Einstellungen &rsaquo; dein Name &rsaquo; iCloud &rsaquo; Speicher verwalten &rsaquo; Backups).</li>
-                  <li>Hast du mit Pro Serien erneut angesehen, merkt sich Seriel das in deiner iCloud. Beim Löschen der App bleibt dieser Eintrag erhalten; du entfernst ihn unter Einstellungen &rsaquo; dein Name &rsaquo; iCloud &rsaquo; Speicher verwalten &rsaquo; Seriel.</li>
-                  <li>Bist du bei Trakt angemeldet, leert <strong>Abmelden und Bibliothek entfernen</strong> Seriel, ohne die App zu löschen, und löscht auch diesen Eintrag in deiner iCloud. Daten in deinem Trakt-Konto verwaltest du auf trakt.tv.</li>
                 </ul>
                 <p>Außer E-Mails, die du mir geschickt hast, habe ich keine Daten von dir; auf Wunsch lösche ich auch diese. Siehe die <a href="/privacy/">Datenschutzerklärung</a>.</p>
               </div>
@@ -634,8 +654,8 @@
           <details id="offline">
             <summary><span lang="en">Does Seriel work offline?</span><span lang="de">Funktioniert Seriel offline?</span></summary>
             <div class="answer">
-              <p lang="en">Your library, marking episodes and rating all work offline. Shows and artwork you&rsquo;ve already opened are kept on the device; new information needs a connection. With Trakt sync, changes you make offline are sent as soon as you&rsquo;re back online.</p>
-              <p lang="de">Deine Bibliothek, das Abhaken von Folgen und Bewerten funktionieren offline. Serien und Bilder, die du schon geöffnet hast, bleiben auf dem Gerät; neue Informationen brauchen eine Verbindung. Mit Trakt-Sync werden Änderungen, die du offline machst, übertragen, sobald du wieder online bist.</p>
+              <p lang="en">Your library, marking episodes and rating all work offline. Shows and artwork you&rsquo;ve already opened are kept on the device; new information needs a connection. Changes you make offline reach iCloud or Trakt as soon as you&rsquo;re back online.</p>
+              <p lang="de">Deine Bibliothek, das Abhaken von Folgen und Bewerten funktionieren offline. Serien und Bilder, die du schon geöffnet hast, bleiben auf dem Gerät; neue Informationen brauchen eine Verbindung. Was du offline änderst, geht an iCloud oder Trakt, sobald du wieder online bist.</p>
             </div>
           </details>
         </div>

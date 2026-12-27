@@ -74,8 +74,9 @@ The facts
   Price        Free for up to 10 active shows, with an unlimited watchlist.
                Seriel Pro is a monthly or yearly subscription or a one-time
                purchase; the App Store shows the price in your country.
-  Account      None needed. The library stays on the device; two-way Trakt
-               sync is optional, with Pro.
+  Account      None needed. The library is kept on the device and in the
+               user's own iCloud, which keeps iPhone and iPad in step for
+               free. Two-way Trakt sync is optional, with Pro.
   Privacy      No ads, no analytics, no tracking
   Languages    English, German
   Age rating   13+
